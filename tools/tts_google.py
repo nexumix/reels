@@ -62,8 +62,23 @@ def build_voice(job, tmp):
         body = {"input": {"text": line}, "voice": {"languageCode": lang, "name": voice},
                 "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 44100, "speakingRate": rate}}
         if "Chirp3" in voice: body["audioConfig"].pop("speakingRate")  # Chirp 3 HD hız ayarını desteklemeyebilir
-        a = _req(f"{API}/text:synthesize?key={key}", body)
-        raw = os.path.join(tmp, f"tts{i}.wav"); open(raw, "wb").write(base64.b64decode(a["audioContent"]))
+        raw = os.path.join(tmp, f"tts{i}.wav")
+        gap = float(t.get("gap", 0))
+        sents = [x for x in re.split(r"(?<=[.!?…])\s+", line) if x.strip()] if gap > 0 else [line]
+        if len(sents) <= 1:
+            body["input"]["text"] = line
+            a = _req(f"{API}/text:synthesize?key={key}", body); open(raw, "wb").write(base64.b64decode(a["audioContent"]))
+        else:  # cümle arası nefes payı: her cümle ayrı sentezlenir, araya sessizlik konur (daha yavaş, anlaşılır anlatım)
+            parts = []
+            for k, snt in enumerate(sents):
+                b = json.loads(json.dumps(body)); b["input"]["text"] = snt
+                a = _req(f"{API}/text:synthesize?key={key}", b)
+                pr = os.path.join(tmp, f"tts{i}_{k}.wav"); open(pr, "wb").write(base64.b64decode(a["audioContent"]))
+                pt = os.path.join(tmp, f"tts{i}_{k}t.wav")
+                subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", pr, "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=%.2f" % (gap if k < len(sents) - 1 else 0), "-ar", "44100", "-ac", "1", pt], check=True)
+                parts.append(pt)
+            ins = sum((["-i", x] for x in parts), [])
+            subprocess.run(["ffmpeg", "-y", "-v", "error"] + ins + ["-filter_complex", "".join(f"[{k}]" for k in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1[o]", "-map", "[o]", raw], check=True)
         out = os.path.join(tmp, f"tts{i}t.wav")
         af = "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse"
         if "Chirp3" in voice and rate != 1.0: af += f",atempo={rate}"

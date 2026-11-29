@@ -1,0 +1,763 @@
+{
+ "out": "out/2026-11-30/premium_dis_klinigi_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/ce81eb17-6e42-4d4e-8786-5e48aaf992e6.m4a",
+  "volume": 0.11,
+  "loop": [
+   2.857,
+   14.286
+  ]
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 0.9,
+  "gap": 0.38,
+  "lines": [
+   "Diş kliniğiniz iş sağlığı ve güvenliği denetimine hazır mı? Bu altı maddeyi kaydedin, tek tek kontrol edin.",
+   "Bir: risk değerlendirmesi. Yazılı ve güncel olmalı. Biyolojik, kimyasal ve radyasyon riskleri, ergonomi ve elektrik riskleri. Klinikte bir şey değiştiğinde yenilenmeli.",
+   "İki: iş güvenliği uzmanı ve işyeri hekimi. Çalışanlarınızın sağlık gözetimi düzenli yapılmalı. Hizmet süresi, tehlike sınıfına ve çalışan sayısına göre belirlenir.",
+   "Üç: biyolojik risk. Kullanılmış iğnenin kapağı elle geri takılmaz. Kesici atık kutusu ünitenin hemen yanında olmalı. Batma olursa ne yapılacağı yazılı olmalı.",
+   "Dört: kimyasal ve sterilizasyon. Dezenfektanların güvenlik bilgi formları klinikte bulunmalı. Otoklav çevrimleri kaydedilmeli. Kayıt yoksa, yaptığınızı kanıtlayamazsınız.",
+   "Beş: radyasyon. Röntgen çekiminde kurşun önlük ve tiroid koruyucu kullanılmalı. Gereken personelde doz takibi yapılmalı.",
+   "Altı: acil durum. Yazılı bir acil durum planı, erişilebilir yangın söndürücü, ekip eğitimi ve tahliye tatbikatı.",
+   "Seriyi kaçırmamak için Tepe OSGB'yi takip edin, videoyu kaydedin ve meslektaşınızla paylaşın. Kliniğiniz için destek isterseniz profildeki WhatsApp butonuna dokunun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1663185551550-f8f56529ac5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "DİŞ KLİNİĞİ REHBERİ · BÖLÜM 4",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.1,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Kliniğin İSG denetimine hazır mı?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 100,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up",
+     "gap": 26
+    },
+    {
+     "text": "Kaydet: 6 maddelik kontrol listesi",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 42,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.2,
+     "gap": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1606811856475-5e6fcdc6e509?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · RİSK DEĞERLENDİRMESİ",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Yazılı ve güncel olmalı",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Biyolojik · kimyasal · radyasyon",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Ergonomi ve elektrik riskleri",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Değişiklikte yenilenir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1643660527070-03ed14b41677?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · UZMAN VE HEKİM",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "İSG ekibin hazır mı?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "İş güvenliği uzmanı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "İşyeri hekimi · sağlık gözetimi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Süre: tehlike sınıfı + çalışan sayısı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1728102192583-fa36dba10304?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · BİYOLOJİK RİSK",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Batma yaralanmasına dikkat",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "İğne kapağı elle geri takılmaz",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Kesici atık kutusu ünitenin yanında",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Maruziyet sonrası prosedür yazılı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/10582937.jpg",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "04 · KİMYASAL VE STERİLİZASYON",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "04",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Kayıt yoksa kanıt yok",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Dezenfektanların güvenlik bilgi formu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Otoklav çevrim kayıtları",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Havalandırma ve eldiven seçimi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/5405156.jpg",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "05 · RADYASYON",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "05",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Röntgende korunma şart",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Kurşun önlük ve tiroid koruyucu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Gereken personelde doz takibi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Uyarı işaretleri görünür",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1643252819983-7cfa20188914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "06 · ACİL DURUM",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "06",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Plan, tüp, tatbikat",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Yazılı acil durum planı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Erişilebilir yangın söndürücü",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Ekip eğitimi ve tahliye tatbikatı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1663185551550-f8f56529ac5e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Kliniğini birlikte denetime hazırlayalım",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 78,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET  ·  PAYLAŞ",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 1.0,
+     "pill": "#F28C0F",
+     "pad": [
+      28,
+      14
+     ],
+     "gap": 26
+    },
+    {
+     "text": "Sıradaki bölüm: diş kliniğinde eğitim zorunlulukları",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.5,
+     "gap": 18
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.2,
+     "gap": 18
+    },
+    {
+     "text": "Ara  +90 216 434 83 73",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "gap": 18
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.9,
+     "gap": 18
+    },
+    {
+     "text": "info@tepeosgb.com  ·  tepeosgb.com",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 30,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 3.0,
+     "gap": 18
+    }
+   ]
+  }
+ ]
+}

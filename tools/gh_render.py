@@ -128,7 +128,19 @@ def logo_cutout(src_path, out_path, width, on_dark=True):
     canvas.alpha_composite(out, (pad, pad)); canvas.save(out_path)
     return canvas.size, pad
 
-def render_scene(sc, i, tmp, scrim):
+def progress_png(n, i, color, path):
+    """Hikâye tarzı bölüm çubuğu: geçmiş sahneler beyaz, mevcut sahne vurgu rengi, gelecek soluk."""
+    img = Image.new("RGBA", (W, 60), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
+    x0, x1, gap, h, y = 64, W - 64, 10, 7, 30
+    sw = (x1 - x0 - gap * (n - 1)) / n
+    for k in range(n):
+        a = x0 + k * (sw + gap)
+        col = hexrgb(color) if k == i else ((255, 255, 255, 215) if k < i else (255, 255, 255, 70))
+        d.rounded_rectangle([int(a), y, int(a + sw), y + h], 4, fill=col)
+    img.save(path)
+
+def render_scene(sc, i, tmp, scrim, job=None):
+    job = job or {}
     photo = fetch(sc["photo"], tmp, f"p{i}.jpg")
     im = Image.open(photo).convert("RGB")
     if sc.get("fit") == "blur" or (sc.get("fit") != "cover" and im.width > im.height * 0.75):
@@ -152,9 +164,14 @@ def render_scene(sc, i, tmp, scrim):
         cmd += ["-loop", "1", "-t", f"{dur}", "-i", p]; els.append((el, bw, bh))
     zx = f"(iw-iw/zoom)/2+{pan}*(iw-iw/zoom)/2*on/{frames}"
     fc = [f"[0:v]scale={int(W*1.25)}:{int(H*1.25)}:force_original_aspect_ratio=increase,crop={int(W*1.25)}:{int(H*1.25)},"
-          f"zoompan=z='1+0.09*on/{frames}':x='{zx}':y='(ih-ih/zoom)/2':d={frames}:s={W}x{H}:fps={FPS},setsar=1,format=rgba[bg]",
+          f"zoompan=z='1+{job.get('zoom', 0.09)}*on/{frames}':x='{zx}':y='(ih-ih/zoom)/2':d={frames}:s={W}x{H}:fps={FPS},setsar=1"
+          + (",eq=contrast=1.08:saturation=1.12:brightness=-0.015,vignette=angle=PI/5" if job.get("grade") else "") + ",format=rgba[bg]",
           "[bg][1:v]overlay=0:0[s0]"]
     prev = "s0"
+    if job.get("progress"):
+        pp = os.path.join(tmp, f"prog{i}.png"); progress_png(len(job["scenes"]), i, job["progress"].get("color", "#F28C0F"), pp)
+        cmd += ["-loop", "1", "-t", f"{dur}", "-i", pp]; pi = len(els) + 2
+        fc.append(f"[{pi}:v]format=rgba[pg]"); fc.append(f"[{prev}][pg]overlay=0:0[spg]"); prev = "spg"
     for j, (el, bw, bh) in enumerate(els):
         at = float(el.get("at", 0.3)); anim = el.get("anim", "up")
         fade = f",fade=t=in:st={at}:d=0.45:alpha=1" if anim != "none" else ""
@@ -184,7 +201,7 @@ def main(job_path):
             else: print("TTS atlandı (anahtar yok); job voice kullanılacak:", job.get("voice"))
         except Exception as e: print("TTS HATASI, job voice ile devam:", e)
     scrim = os.path.join(tmp, "scrim.png"); scrim_png(job.get("scrim", "#010923"), scrim, job.get("scrim_top", 700))
-    parts = [render_scene(sc, i, tmp, scrim) for i, sc in enumerate(job["scenes"])]
+    parts = [render_scene(sc, i, tmp, scrim, job) for i, sc in enumerate(job["scenes"])]
     tr = float(job.get("transition", 0.8))
     cmd = ["ffmpeg", "-y", "-loglevel", "error"]
     for p, _ in parts: cmd += ["-i", p]
@@ -228,7 +245,9 @@ def main(job_path):
         mp = fetch(job["music"]["src"], tmp, "music" + os.path.splitext(job["music"]["src"].split("?")[0])[1])
         cmd += ["-stream_loop", "-1", "-i", mp]; mi = idx; idx += 1
         mv = job["music"].get("volume", 0.15)
-        fc.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,atrim=0:{total:.2f},volume={mv},afade=t=in:d=0.3,afade=t=out:st={total-1.5:.2f}:d=1.5[mu]")
+        lp_ = job["music"].get("loop")  # [başlangıç, bitiş] sn: kısa kütüphane parçalarında dikişsiz döngü (beat hizalı)
+        lpf = (f"atrim={lp_[0]}:{lp_[1]},asetpts=PTS-STARTPTS,aloop=loop=-1:size={int((lp_[1]-lp_[0])*44100)}," if lp_ else "")
+        fc.append(f"[{mi}:a]aresample=44100,aformat=channel_layouts=stereo,{lpf}atrim=0:{total:.2f},asetpts=PTS-STARTPTS,volume={mv},afade=t=in:d=0.3,afade=t=out:st={total-1.5:.2f}:d=1.5[mu]")
     if job.get("voice") and job.get("music"):
         fc.append("[vo]asplit=2[vk][vm]")
         fc.append("[mu][vk]sidechaincompress=threshold=0.02:ratio=10:attack=15:release=350[duck]")
