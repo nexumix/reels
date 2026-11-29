@@ -9,6 +9,8 @@ Amaç: milyonlarca izlenme, takip + yorum, yeni müşteri (telefon / WhatsApp / 
 
 > **28.11.2026 KULLANICI GERİ BİLDİRİMİ (KESİN):** (1) Danışmanlık reels'leri kötü gidiyor → Tepe Danışmanlık içeriklerinin ÇOĞUNLUĞU para / yatırım teşvikleri / hibe-destek programları (KOSGEB, kalkınma ajansları, TÜBİTAK, Eximbank, ihracat destekleri) / marka-patent tescili olacak; ISO ve diğer hizmetler haftada en fazla 1-2 kez, mümkünse "destek/kazanç" açısıyla. Tutar/oran/limit ASLA yazılmaz (kural 2). (2) Tüm hesaplarda stil: daha şık, premium, kurumsal, ilgi çekici; videonun sonunda NET yönlendirme ("Hemen ara, yol haritanı çıkaralım" + telefon/WhatsApp). Tepe tecrübesini vurgula (uydurma sayı yok; kuruluş yılı/müşteri sayısı kullanıcıdan gelirse kullan). (3) OSGB: Yeni Bina Yangın Yönetmeliği serisine yüklen; tutan sektör serileri (diş kliniği, kuaför) devam bölümleri.
 
+> **29.11.2026 KULLANICI GERİ BİLDİRİMİ — YANGIN SERİSİ:** Yeni Bina Yangın Yönetmeliği 1. bölüm 1,2B izlendi. Kullanıcı: "detaylarına gir, ilgi çekici ol, daha anlaşılır anlat, seslendirme hızını yavaşlat". OSGB yangın serisinde: madde madde ("1 · …, 2 · …"), her sahnede tek kural + kimi kapsadığı; tts rate 0.95 (genel varsayılan 1.08). Yönetmelik 1.1.2028'de yürürlüğe giriyor, mevcut binalara 1.1.2029'a kadar süre — 'hemen zorunlu' deme. Kaynakta olmayan detay (ekip kişi sayısı, bakım aralığı vb.) UYDURMA.
+
 ## KESİN KURALLAR (ihlal = paylaşma)
 1. Ahlaksız, siyasi, ırkçı, dini, tartışmalı içerik YOK (gündem, parti, dini gün, ünlü kişi yok).
 2. FİYAT YOK: hiçbir tutar, ücret, TL/USD/EUR, indirim oranı, "ucuz/uygun fiyat", yatırım tutarı eşiği (ör. vatandaşlık tutarı) yazılmaz.
