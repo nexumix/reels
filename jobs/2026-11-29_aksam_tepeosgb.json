@@ -1,0 +1,435 @@
+{
+ "out": "out/2026-11-29/aksam_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "transition": 1.0,
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/cf166bed-0030-451e-bc35-3660e24a92c0.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 1.0,
+  "lines": [
+   "Diş kliniğinde en çok yapılan üç hata. Üçüncüsünü çoğu klinik fark etmiyor bile.",
+   "Bir: kullanılmış iğnenin kapağını elle geri takmak. Batma yaralanmalarının sık nedenlerinden biri. Kesici atık kutusu her ünitenin hemen yanında olmalı.",
+   "İki: sterilizasyonu kayıt altına almamak. Otoklav çevrimleri düzenli izlenmeli ve kaydedilmeli. Kayıt yoksa, yaptığını kanıtlayamazsın.",
+   "Üç: röntgen çekiminde korunmayı atlamak. Hastaya kurşun önlük ve tiroid koruyucu, gereken ekip üyelerine doz takibi. Bu adım çoğu zaman unutuluyor.",
+   "Tepe OSGB olarak kliniğinin risklerini yerinde değerlendiriyoruz. İş güvenliği uzmanımız ve işyeri hekimimizle eğitimleri ve kayıtları tek elden yönetiyoruz.",
+   "Kliniğin için hemen ara, yol haritanı birlikte çıkaralım. Ya da profildeki WhatsApp butonuna dokun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/1530917.jpg",
+   "dur": 4.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "DİŞ KLİNİĞİ · BÖLÜM 3",
+     "x": 96,
+     "y": 880,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Diş kliniğinde en çok yapılan 3 hata",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 92,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade"
+    },
+    {
+     "text": "3. hatayı çoğu klinik bilmiyor",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1728102199887-a285f8957c5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 1",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "İğne ucunu geri kapatmak",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Batma yaralanmalarının sık nedeni",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kesici atık kutusu hemen yanında",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/2530987.jpg",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 2",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Sterilizasyonu kaydetmemek",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Otoklav çevrimleri izlenmeli",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kayıt yoksa kanıt da yok",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/1704855.jpg",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 3",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Röntgende korunmayı atlamak",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Kurşun önlük ve tiroid koruyucu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Ekip için doz takibi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/2458206.jpg",
+   "dur": 6.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEPE OSGB",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Kliniğine özel İSG planı",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Yerinde risk değerlendirmesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Uzman + işyeri hekimi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Eğitim ve kayıtlar tek elden",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1643916800611-1302e8d27c38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Kliniğini birlikte güvenli yapalım",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Hemen ara, yol haritanı çıkaralım",
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 0.9
+    },
+    {
+     "text": "Ara  +90 216 434 83 73",
+     "size": 50,
+     "font": "bold",
+     "color": "#08295A",
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ],
+     "x": 96,
+     "w": 900,
+     "y": "auto",
+     "at": 1.3
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 1.7
+    },
+    {
+     "text": "+90 850 305 40 19 · info@tepeosgb.com",
+     "size": 32,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 2.1
+    },
+    {
+     "text": "Yorumlara “KLİNİK” yaz, sana dönelim",
+     "size": 36,
+     "font": "body",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 2.5
+    },
+    {
+     "text": "Yeni bölümler için takip et",
+     "size": 36,
+     "font": "body",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 2.9
+    }
+   ]
+  }
+ ]
+}
