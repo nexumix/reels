@@ -88,7 +88,7 @@ def scrim_png(color, path, top=700):
     for yy in range(H):
         if yy < top: a = 0
         else:
-            t = (yy - top) / (H - top); a = int(255 * min(0.97, 0.15 + 1.6 * t) if t < 0.5 else 255 * min(0.97, 0.82 + 0.3 * (t - 0.5)))
+            t = (yy - top) / (H - top); x = min(1.0, t / 0.55); a = int(255 * 0.97 * x * x * (3 - 2 * x))  # yumuşak geçiş (sert bant yok)
         for xx in range(W): px[xx, yy] = (r, g, b, a)
     # top fade for logo legibility
     for yy in range(0, 320):
