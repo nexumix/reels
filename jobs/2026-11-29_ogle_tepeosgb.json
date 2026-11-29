@@ -30,7 +30,7 @@
  },
  "scenes": [
   {
-   "photo": "https://images.unsplash.com/photo-1791714975692-3a07f7f3b861?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1706629505300-168aa1604912?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 4.5,
    "fit": "cover",
    "elements": [
@@ -316,7 +316,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1621607512022-6aecc4fed814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1695527081827-fdbc4e77be9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 6.5,
    "fit": "cover",
    "elements": [
