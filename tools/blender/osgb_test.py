@@ -4,6 +4,8 @@ from mathutils import Vector
 argv = sys.argv[sys.argv.index("--") + 1:]
 OUT, FONT = argv[0], argv[1]
 FRAMES = int(argv[2]) if len(argv) > 2 else 192
+FSTART = int(argv[3]) if len(argv) > 3 else 1
+FEND = int(argv[4]) if len(argv) > 4 else FRAMES
 random.seed(7)
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc = bpy.context.scene
@@ -14,7 +16,7 @@ except Exception: pass
 sc.cycles.max_bounces = 4; sc.cycles.diffuse_bounces = 2; sc.cycles.glossy_bounces = 2; sc.cycles.transmission_bounces = 2
 sc.render.use_persistent_data = True
 sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = 1080, 1920, 100
-sc.render.fps = 24; sc.frame_start = 1; sc.frame_end = FRAMES
+sc.render.fps = 24; sc.frame_start = FSTART; sc.frame_end = FEND
 sc.render.image_settings.file_format = "PNG"; sc.render.filepath = OUT.rstrip("/") + "/f_"
 sc.view_settings.view_transform = "AgX"
 try: sc.view_settings.look = "AgX - Medium High Contrast"

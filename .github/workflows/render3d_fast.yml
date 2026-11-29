@@ -1,0 +1,82 @@
+name: Render 3D fast (paralel)
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        description: "tools/blender/<sahne>.py"
+        required: false
+        default: "tools/blender/osgb_test.py"
+      out:
+        description: "çıktı adı"
+        required: false
+        default: "osgb_3d_test"
+      frames:
+        description: "toplam kare (24 fps), 8'e bölünür"
+        required: false
+        default: "192"
+permissions:
+  contents: write
+concurrency:
+  group: render3d-fast
+  cancel-in-progress: false
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Install Blender
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libxkbcommon0 libsm6 libegl1 > /dev/null
+          curl -sL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          mkdir -p /opt/blender && tar -xf /tmp/b.tar.xz -C /opt/blender --strip-components=1
+          mkdir -p .fonts && curl -sL -o .fonts/Lato-Black.ttf https://github.com/google/fonts/raw/main/ofl/lato/Lato-Black.ttf
+      - name: Render shard
+        run: |
+          N=${{ github.event.inputs.frames || '192' }}; PER=$(( (N + 7) / 8 ))
+          S=$(( ${{ matrix.shard }} * PER + 1 )); E=$(( S + PER - 1 )); [ $E -gt $N ] && E=$N
+          echo "frames $S-$E"
+          mkdir -p /tmp/frames
+          time /opt/blender/blender -b -noaudio -P ${{ github.event.inputs.script || 'tools/blender/osgb_test.py' }} -- /tmp/frames "$PWD/.fonts/Lato-Black.ttf" $N $S $E 2>&1 | grep --line-buffered -E "Saved|rror" 
+          ls /tmp/frames | wc -l
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.shard }}
+          path: /tmp/frames
+          retention-days: 1
+  merge:
+    needs: shard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: /tmp/frames
+      - name: Encode + music
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p out/3d; NAME=${{ github.event.inputs.out || 'osgb_3d_test' }}
+          N=$(ls /tmp/frames | wc -l); D=$(python3 -c "print($N/24)"); echo "frames $N dur $D"
+          curl -sL -o /tmp/m.m4a https://cdn.orshot.com/library/music/cf166bed-0030-451e-bc35-3660e24a92c0.m4a
+          ffmpeg -v error -y -framerate 24 -start_number 1 -i /tmp/frames/f_%04d.png -i /tmp/m.m4a \
+            -filter_complex "[1:a]volume=0.35,afade=t=in:d=0.5,afade=t=out:st=$(python3 -c "print($D-1.2)"):d=1.2[a]" \
+            -map 0:v -map "[a]" -t $D -c:v libx264 -pix_fmt yuv420p -crf 18 -preset veryfast -c:a aac -b:a 160k out/3d/$NAME.mp4
+          ls -la out/3d
+      - name: Commit
+        run: |
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git sparse-checkout disable || true
+          git add out/3d; git diff --cached --quiet && exit 0
+          git commit -m "Render 3D fast [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

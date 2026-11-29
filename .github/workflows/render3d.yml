@@ -6,8 +6,6 @@ on:
         description: "kare sayısı (24 fps)"
         required: false
         default: "192"
-  push:
-    paths: ["tools/blender/**.py"]
 permissions:
   contents: write
 concurrency:
