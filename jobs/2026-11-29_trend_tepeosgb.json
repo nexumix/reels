@@ -1,0 +1,473 @@
+{
+ "out": "out/2026-11-29/trend_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "transition": 1.0,
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/f45ba913-bcf1-4c29-96cf-24e424e1936b.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 1.04,
+  "lines": [
+   "Kar ve poyraz geldi, hissedilen sıcaklık sıfıra iniyor. Kışın işyerinde gözden kaçan üç sessiz tehlike var.",
+   "Bir: elektrikli ısıtıcı ve uzatma kablosu. Isıtıcıyı doğrudan prize tak, uzatmaları birbirine ekleme, kâğıt ve kumaştan uzak tut. Aşırı yük, yangın riski demek.",
+   "İki: karbonmonoksit. Kokusuz ve görünmezdir. Soba, gazlı ısıtıcı ya da jeneratörü kapalı ve havasız alanda çalıştırma. Baca ve havalandırmayı kontrol ettir, dedektör kullan.",
+   "Üç: çatıda kar ve buz. Saçaktan düşen buz sarkıtları yaralayabilir. Giriş ve yürüyüş yollarını işaretle, kar temizliği için çatıya korumasız çıkılmasın.",
+   "Tepe OSGB ile kış risklerini değerlendirelim, acil durum planını ve ekibinin eğitimini güncelleyelim. Deneyimli uzman ve işyeri hekimi tek çatı altında.",
+   "Kışı kazasız geçirelim. Hemen ara, yol haritanı çıkaralım ya da profildeki WhatsApp butonuna dokun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1672747279256-417011c8b555?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 4.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "KAR GELDİ",
+     "x": 96,
+     "y": 880,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "İşyerinde 3 sessiz tehlike",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 92,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade"
+    },
+    {
+     "text": "Hissedilen sıcaklık sıfıra iniyor",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/4784435.jpg",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEHLİKE 1",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Isıtıcı + uzatma kablosu",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Isıtıcıyı doğrudan prize tak",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Uzatmaları birbirine ekleme",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kâğıt ve kumaştan uzak tut",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/17575.jpg",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEHLİKE 2",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Karbonmonoksit",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Kokusuz ve görünmez",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kapalı alanda yanma = risk",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Baca, havalandırma, dedektör",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1691727478536-2ca8a005987b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEHLİKE 3",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Çatıda kar ve buz",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Saçaktaki buz sarkıtları",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Giriş ve yolları işaretle",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Çatıya korumasız çıkma",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1728581665834-82b3b0320d28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEPE OSGB İLE",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Kışa hazır işyeri",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "1 · Kış risk değerlendirmesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "2 · Acil durum planı ve eğitim",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "3 · Uzman ve hekim desteği",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1767642437202-67287bd0d888?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Kışı kazasız geçirelim",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Hemen ara, yol haritanı çıkaralım",
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 0.9
+    },
+    {
+     "text": "Ara  +90 216 434 83 73",
+     "size": 50,
+     "font": "bold",
+     "color": "#08295A",
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ],
+     "x": 96,
+     "w": 900,
+     "y": "auto",
+     "at": 1.3
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 1.7
+    },
+    {
+     "text": "+90 850 305 40 19 · info@tepeosgb.com",
+     "size": 32,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 2.1
+    },
+    {
+     "text": "Yorumlara “KIŞ” yaz, sana dönelim",
+     "size": 36,
+     "font": "body",
+     "color": "#FFFFFF",
+     "x": 72,
+     "w": 936,
+     "y": "auto",
+     "at": 2.5
+    }
+   ]
+  }
+ ]
+}
