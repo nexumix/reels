@@ -1,0 +1,285 @@
+{
+ "out": "out/2026-11-30/gundem_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "transition": 1.0,
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/3d0c0697-78d5-49ee-918c-facf42792ec8.m4a",
+  "volume": 0.1
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 1.0,
+  "lines": [
+   "Geçtiğimiz günlerde bir iş yerinde onarım sırasında seyyar iskeleden düşen bir çalışanımız, on gün süren yaşam mücadelesini kaybetti. Kendisini saygıyla anıyor, ailesine ve yakınlarına başsağlığı diliyoruz.",
+   "Seyyar iskele alçak görünse de üzerinde çalışmak yüksekte çalışmadır. Kısa süreli bir onarım işi bile aynı özeni gerektirir.",
+   "Önce kurulum ve kontrol: iskele sağlam ve düz bir zemine kurulmalı, tekerlekleri kilitlenmeli, korkulukları ve platformu tam olmalı. Her kullanımdan önce yetkin bir kişi kontrol etmeli.",
+   "Ardından doğru kullanım: üzerinde çalışan varken iskele asla taşınmamalı. Baret ve uygun koruyucu donanım kullanılmalı; çalışanlar yüksekte çalışma eğitimi almış olmalı ve gözetim altında çalışmalı.",
+   "Her çalışan, akşam evine sağ salim dönmeli. İş güvenliği hepimizin ortak sorumluluğu."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1651951862701-9089f8f09c28?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "GÜNDEM · ANMA",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Bir çalışanımızı daha kaybettik",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade"
+    },
+    {
+     "text": "Seyyar iskeleden düşerek hayatını kaybeden çalışanımızı saygıyla anıyor, yakınlarına başsağlığı diliyoruz.",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1786155458351-b2c4f594b07e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Seyyar iskele de yüksekte çalışmadır",
+     "x": 72,
+     "y": 1000,
+     "w": 936,
+     "size": 92,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Kısa süreli bir onarım işi bile aynı özeni gerektirir.",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1674558346850-7cbd4025ecff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "ÖNLEM 1",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Kurulum ve kontrol",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Sağlam zemin, kilitli tekerlek",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#FFFFFF26",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Korkuluk ve tam döşenmiş platform",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#FFFFFF26",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Her kullanımdan önce kontrol",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#FFFFFF26",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1705247085166-ed4ba0adbdf9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "ÖNLEM 2",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Doğru kullanım ve eğitim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Üzerinde kişi varken taşıma yok",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#FFFFFF26",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Baret ve uygun KKD",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#FFFFFF26",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Yüksekte çalışma eğitimi, gözetim",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#FFFFFF26",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1707526176242-e9761fd81483?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Her çalışan evine sağ salim dönmeli.",
+     "x": 72,
+     "y": 1000,
+     "w": 936,
+     "size": 92,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "İş güvenliği hepimizin ortak sorumluluğu.",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
