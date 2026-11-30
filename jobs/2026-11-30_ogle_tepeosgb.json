@@ -178,7 +178,7 @@
    ]
   },
   {
-   "photo": "https://storage.orshot.com/stock/pixabay/photo/4666065.jpg",
+   "photo": "https://images.unsplash.com/photo-1610056494071-9373f12bf769?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -271,7 +271,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1788005163182-c0e7d399974f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1632243575963-3143700087ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9.5,
    "fit": "cover",
    "elements": [
