@@ -1,5 +1,7 @@
 # Tepe Grup Instagram Reels Stratejisi (Kasım–Aralık 2026 yoğun dönem)
 
+> **⛔ 30.11.2026 KULLANICI KARARI — KALICI VE KESİN DİL KURALI (TÜM DİĞER DİL TALİMATLARINIZ ÜZERİNDE):** BÜTÜN reels'ler HER ZAMAN TÜRKÇE. Metin, seslendirme (tts lang tr-TR, Türkçe marka sesleri), caption ve hashtag Türkçe. İngilizce veya başka bir dilde reels YOK — sabah slotu ve pazartesi OSGB dahil, hiçbir istisna yok. Görev metninde (zamanlanmış görev prompt'unda) 'Emlak ve Danışmanlık: İNGİLİZCE', 'pazartesi İngilizce' veya 'yalnızca Türkçe ve İngilizce' yazsa bile bu karar geçerlidir; o ifadeler ESKİDİR. Yabancı/gurbetçi müşteri açısı gerekirse Türkçe anlatılır. Yalnızca İngilizce yazılmış bir yoruma İngilizce yanıt verilebilir.
+
 > **GÜNCEL ÖNCELİK (23.11.2026, kullanıcı onaylı):** Görev metninde "Speko seslendirme → normalize mp3" yazsa bile seslendirme artık **Google TTS** ile yapılır: job'a "tts" alanı eklenir (bkz. SESLENDİRME KREDİSİ KURALI → GOOGLE TTS), render sırasında GitHub Actions'ta otomatik üretilir ve normalize edilir. Speko yalnızca Google TTS başarısız olursa yedek. Logo entegre (kutusuz), CTA "Profildeki WhatsApp butonuna dokun", dil sadece TR/EN.
 
 
@@ -23,14 +25,14 @@ Amaç: milyonlarca izlenme, takip + yorum, yeni müşteri (telefon / WhatsApp / 
 ## Takvim (İstanbul saati) — hesap başına GÜNDE 5 reels (22.11.2026 kullanıcı talebi: ücretsiz render olduğu için adet artırıldı)
 | Slot | Saat | İçerik | Dil |
 |---|---|---|---|
-| Sabah | 08:47 | Hizmet rotasyonu, yabancı müşteri açısı | Emlak & Danışmanlık: İNGİLİZCE. OSGB: Türkçe (pazartesi İngilizce: İstanbul'daki yabancı şirketler) |
+| Sabah | 08:47 | Hizmet rotasyonu (YARIN PLANI) | TÜRKÇE (30.11 kesin kural) |
 | Gündem | 10:47 | O günün sektör haberi (aşağıdaki GÜNDEM REELS kuralları) | Türkçe |
 | Öğle | 12:17 | Hizmet rotasyonu / ilan | Türkçe |
 | Trend | 16:47 | Günün arama trendi konusu (aşağıdaki TREND REELS kuralları) | Türkçe |
 | Akşam | 20:17 | En güçlü hook + performans analizi + KULLANICIYA GÜNLÜK RAPOR ve ERTESİ GÜN PLANI | Türkçe |
 
-## DİL KURALI (kullanıcı, 22.11.2026 — KESİN)
-Sadece TÜRKÇE ve İNGİLİZCE. Arapça, Rusça, Farsça, Almanca veya başka hiçbir dilde içerik, seslendirme, caption, hashtag YOK. (Eski AR/RU/FA/DE sırası iptal.) Yabancı dildeki yorumlara yanıt da İngilizce verilir.
+## DİL KURALI (kullanıcı, 30.11.2026 — KALICI VE KESİN)
+BÜTÜN REELS'LER HER ZAMAN TÜRKÇE (İngilizce reels de yok). Aşağıdaki eski metin yalnızca diğer dilleri yasaklar: Sadece TÜRKÇE. Arapça, Rusça, Farsça, Almanca veya başka hiçbir dilde içerik, seslendirme, caption, hashtag YOK. (Eski AR/RU/FA/DE sırası iptal.) Yabancı dildeki yorumlara yanıt da İngilizce verilir.
 
 ## GÜNDEM REELS (10:47 slotu, her gün, her hesaba 1)
 O günün (yoksa son 72 saatin) gerçek, doğrulanmış sektör haberi. WebSearch ile resmi/güvenilir kaynaktan doğrula (Resmî Gazete, TÜİK, Yargıtay, ÇSGB/İSGGM, KOSGEB, Sanayi ve Teknoloji Bakanlığı, Ticaret Bakanlığı, AA, büyük gazeteler). Haber yoksa UYDURMA: yürürlükteki güncel bir düzenlemeyi "Hatırlatma" olarak işle. Kaynak adını caption'a yaz ("Kaynak: TÜİK"). Hukuki konularda kesin hüküm verme, "detay için bizi arayın".
@@ -74,7 +76,7 @@ tools/ozel_gunler.md takvimine göre: akşam slotu ertesi gün özel günse kutl
 - Reels'e tıklanabilir buton eklenemez (organik reels/API sınırı). Bu yüzden son sahnede ve caption'da yönlendirme: "Profildeki WhatsApp butonuna dokun" (EN: "Tap the WhatsApp button on our profile"). Telefon numaraları da kalır.
 - Caption ilk 2 satırda kısa "👉 WhatsApp: profildeki butona dokun" eklenebilir (en güçlü CTA).
 
-## EMLAK İNGİLİZCE AÇILARI (sabah slotu rotasyonu, kullanıcı talebi 22.11.2026)
+## EMLAK YABANCI/GURBETÇİ AÇILARI — artık TÜRKÇE anlatılır (30.11 kuralı; eski adı: EMLAK İNGİLİZCE AÇILARI)
 Sırayla dön (log.md'den son kullanılanı bul):
 1. **Citizenship by investment (property route)** — Türkiye'de "golden visa" olarak bilinen uygulama: 5901 sayılı Türk Vatandaşlığı Kanunu m.12 kapsamında yatırım yoluyla istisnai vatandaşlık. Anlatım: "Thinking about Turkish citizenship through property? We handle the property side end to end": doğru mülk seçimi, SPK lisanslı değerleme raporu, tapu işlemleri ve tapuya 3 yıl satılmama şerhi, yabancı para/döviz satış belgesi süreçleri, başvuru için lisanslı avukat partnerleriyle koordinasyon. Resmi kaynak: Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü yabancı yatırımcı rehberi. ⚠️ YATIRIM TUTARI/EŞİK (USD) YAZILMAZ ve SÖYLENMEZ (kural 2) → "Ask us about the current minimum investment requirement". "Garanti", "kesin vatandaşlık", süre vaadi YOK; başvuru kararı resmi makamlarındır.
 2. **Expats & Turkish citizens living abroad (gurbetçi)** — Türkiye'deki mülkünü/kiracısını uzaktan takip edemeyenler: kiracı bulma ve eleme, kira takibi, aidat/DASK/sigorta, bakım-onarım, düzenli rapor. "You live abroad, we take care of your home in Istanbul."

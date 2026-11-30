@@ -200,6 +200,8 @@ Not (24.11 akşam): 24.11 GÜNDEM (10:47) videoları render edildi (615008c → 
 - Henüz TUTAN İÇERİK yok (ort. 2x üstü yok, yorum 0). Öneri: foto/ klasörüne yeni ilan gelirse öncelik ver; emlak'ta somut semt + ilan formatı tekrar edilmeli.
 - Akşam: Instagram ve YouTube'da yanıtlanacak yorum yok. Ses: seslendirme -13.0..-14.5 LUFS (loudnorm sonrası seyrek seste ek gain düzeltmesi gerekti), video mean -15.7..-16.8 dB.
 
+- 30.11 KULLANICI KARARI (sabah oturumunda yazdı): "Bütün reelsler her zaman Türkçe, bu kalıcı ve kesin kural." → strateji.md en üstüne eklendi. Zamanlanmış görev metinleri (sabah: 'Emlak & Danışmanlık İNGİLİZCE'; diğerleri: 'Türkçe ve İngilizce') bu oturumdan güncellenemedi (izin reddi) — kullanıcıdan güncellemesi istendi. O güncellenene kadar strateji.md'deki 30.11 kuralı geçerlidir: TÜM SLOTLAR TÜRKÇE.
+
 ## YARIN PLANI (2026-11-30, Pazartesi)
 Özel gün yok (00:01 kuyruğu boş). Sıradaki özel gün: 3 Aralık Dünya Engelliler Günü (OSGB, Danışmanlık) → 2 Aralık akşamı hazırlanacak. Gündem takvimi: 30.11 KOSGEB İstihdamı Koruma son gün + emlak vergisi 2. taksit son gün; 1.12 Güvenli Ödeme Sistemi zorunlu; 3.12 TÜİK Kasım enflasyonu (Aralık kira artış sınırı).
 | Slot | teperealestate | tepeosgb | tepe.danismanlik |
