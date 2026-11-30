@@ -1,0 +1,505 @@
+{
+ "out": "out/2026-11-30/trend_tepedanismanlik.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 600,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/danismanlik.png",
+  "x": 64,
+  "y": 84,
+  "w": 300,
+  "end_w": 560,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/bc6720a7-d15c-4800-9743-100aca812a13.m4a",
+  "volume": 0.13,
+  "loop": [
+   4.364,
+   15.273
+  ]
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "gap": 0.3,
+  "lines": [
+   "Faiz indirimi gündemde. Yeni yatırım ya da makine alımı mı planlıyorsun? Krediye başvurmadan önce bu üç adımı atla.",
+   "Bir: önce teşvik belgesi. Yatırım teşvik belgesi alınmadan yapılan harcamalar çoğu zaman desteklerden yararlanamaz. Önce belge, sonra harcama.",
+   "İki: destekli finansmanı araştır. Eximbank ihracat kredileri, KOSGEB programları ve kalkınma ajansı çağrıları gibi seçenekleri karşılaştır.",
+   "Üç: dosyanı hazırla. İş planı, fizibilite ve güncel mali tablolar hazır olursa hem banka hem destek başvurusu hızlanır.",
+   "Tepe Danışmanlık uygunluk analizinden başvuru dosyasına kadar yanında. Hangi desteğe uygun olduğunu birlikte çıkaralım.",
+   "Hemen ara, yol haritanı çıkaralım ya da profildeki WhatsApp butonuna dokun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1735494033576-9c882e80504c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TREND · FAİZ İNDİRİMİ",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Faiz indirimi gündemde: yatırımdan önce 3 adım",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 100,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "Krediye başvurmadan önce izle",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 52,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1772588627354-ca3617853217?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · TEŞVİK BELGESİ",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Önce belge, sonra harcama",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Belgeden önceki harcama riskli",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "KDV istisnası, gümrük muafiyeti",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Vergi indirimi gibi araçlar",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1579389083046-e3df9c2b3325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · DESTEKLİ FİNANSMAN",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Seçenekleri karşılaştır",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Eximbank ihracat kredileri",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "KOSGEB programları",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kalkınma ajansı çağrıları",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1785140629289-907350b7e3bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · DOSYAN HAZIR OLSUN",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "İş planı ve fizibilite",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Güncel mali tablolar",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Net yatırım takvimi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Başvuru hızlanır",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1759310610480-48649b55fbdf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEPE DANIŞMANLIK",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Uygunluk analizinden başvuruya",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 86,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Hangi desteğe uygunsun?",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Başvuru dosyası ve takip",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1735494033576-9c882e80504c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Yatırımını doğru planla",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "Hemen ara, yol haritanı çıkaralım",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 0.8
+    },
+    {
+     "text": "Ara  +90 216 434 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 50,
+     "font": "bold",
+     "color": "#08295A",
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ],
+     "at": 1.2
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6
+    },
+    {
+     "text": "+90 850 305 40 19 · info@tepedanismanlik.com.tr",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 30,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.0
+    },
+    {
+     "text": "Yorumlara “YATIRIM” yaz, sana dönelim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 2.4
+    }
+   ]
+  }
+ ]
+}
