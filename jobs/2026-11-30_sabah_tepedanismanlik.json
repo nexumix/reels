@@ -1,0 +1,421 @@
+{
+ "out": "out/2026-11-30/sabah_tepedanismanlik.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 620,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/danismanlik.png",
+  "x": 64,
+  "y": 84,
+  "w": 300,
+  "end_w": 560,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/f45ba913-bcf1-4c29-96cf-24e424e1936b.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "en-US",
+  "gender": "MALE",
+  "voice": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0,
+  "gap": 0.25,
+  "say": {
+   "TÜBİTAK": "Tubitak"
+  },
+  "lines": [
+   "Investing or expanding in Türkiye? Many companies miss out on state support because of three avoidable mistakes.",
+   "One: picking the wrong programme. The investment incentive certificate, KOSGEB, development agencies, TÜBİTAK and export support schemes each have their own rules.",
+   "Two: an incomplete file. Missing company documents, a vague investment plan or weak technical details can stop an application.",
+   "Three: spending too early. Under many schemes, purchases made before approval, or before the certificate date, may not be covered. Plan first, then buy.",
+   "We find the right programme and prepare your file, start to finish. Call us, or tap the WhatsApp button on our profile, and let's map your roadmap. Our numbers are on screen."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1695603414720-2fbd4db0a434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 5.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "INVESTING IN TÜRKIYE",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.1,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Why support applications get rejected",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 90,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade",
+     "gap": 20
+    },
+    {
+     "text": "3 mistakes to avoid",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 1.2,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1533561797500-4fad4750814e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · WRONG PROGRAMME",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Picking the wrong programme",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Incentive certificate · KOSGEB",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Development agencies · TÜBİTAK",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Export support",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.2,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1562240020-ce31ccb0fa7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · INCOMPLETE FILE",
+     "x": 96,
+     "y": 760,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "An incomplete file",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Company documents",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "A clear investment plan",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Technical details & quotes",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1565377167263-d29b5ac85479?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · SPENDING TOO EARLY",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Buying before approval",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Spending before approval or the certificate date may not be covered.",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#F2EEE4",
+     "at": 1.6,
+     "gap": 16
+    },
+    {
+     "text": "Plan first, then buy.",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 3.4,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1695603414720-2fbd4db0a434?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Let's map your support roadmap",
+     "x": 72,
+     "y": 780,
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Call  +90 216 434 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 48,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.9,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ],
+     "gap": 20
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.3
+    },
+    {
+     "text": "+90 850 305 40 19 · info@tepedanismanlik.com.tr",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.7000000000000002
+    },
+    {
+     "text": "Tap the WhatsApp button on our profile",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 2.1
+    },
+    {
+     "text": "Comment “SUPPORT” and we'll reach out",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.5
+    }
+   ]
+  }
+ ]
+}

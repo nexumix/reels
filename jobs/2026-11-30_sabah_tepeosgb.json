@@ -1,0 +1,434 @@
+{
+ "out": "out/2026-11-30/sabah_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 620,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/a87dcb77-29b7-492f-b705-e9eb4cf0b757.m4a",
+  "volume": 0.11,
+  "loop": [
+   2.4,
+   14.4
+  ]
+ },
+ "tts": {
+  "lang": "en-US",
+  "gender": "MALE",
+  "voice": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "gap": 0.3,
+  "lines": [
+   "Running a company in Istanbul? Türkiye has a new building fire regulation. Here is what it means for your workplace.",
+   "It was published in the Official Gazette on the twenty-seventh of November, twenty twenty-six. It comes into force on the first of January, twenty twenty-eight. Existing buildings have until the first of January, twenty twenty-nine, for additional measures.",
+   "One: fire teams. Non-residential buildings with more than fifty occupants need firefighting, rescue, protection and first aid teams. Decide now who does what.",
+   "Two: drills and escape routes. At least one firefighting and evacuation drill every year. Floor evacuation plans must be posted, and escape routes must stay clear.",
+   "Tepe OSGB helps you prepare: risk assessment, emergency plan, fire team training and reported drills. Follow us, save this video, and tap the WhatsApp button on our profile. Our numbers are on screen."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1714769187050-1240cf04ea7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "FOREIGN COMPANIES IN ISTANBUL",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.1,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Türkiye has a new building fire regulation",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade",
+     "gap": 20
+    },
+    {
+     "text": "What it means for your workplace",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 1.2,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1504578325407-4cb0dcfd485b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TIMELINE",
+     "x": 96,
+     "y": 760,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Plan now, no panic",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Official Gazette · 27 Nov 2026",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "In force · 1 January 2028",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Existing buildings · until 1 Jan 2029",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.4,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1770119082739-54f754e5aa1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · FIRE TEAMS",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Fire teams",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Non-residential buildings with 50+ occupants",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 1.4,
+     "gap": 16
+    },
+    {
+     "text": "Firefighting · Rescue",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Protection · First aid",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1765845216368-e609ffc06706?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · DRILLS & ESCAPE ROUTES",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Drill at least once a year",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Firefighting & evacuation drill",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Evacuation plans on every floor",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.2,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Escape routes kept clear",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1714769187050-1240cf04ea7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 12,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Get your workplace ready",
+     "x": 72,
+     "y": 780,
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "FOLLOW · SAVE · SHARE",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 48,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.9,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ],
+     "gap": 20
+    },
+    {
+     "text": "Call  +90 216 434 83 73",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.3
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.7000000000000002
+    },
+    {
+     "text": "+90 850 305 40 19 · info@tepeosgb.com",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.1
+    },
+    {
+     "text": "Tap the WhatsApp button on our profile",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 2.5
+    }
+   ]
+  }
+ ]
+}

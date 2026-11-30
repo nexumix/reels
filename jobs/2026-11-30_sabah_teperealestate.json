@@ -1,0 +1,397 @@
+{
+ "out": "out/2026-11-30/sabah_teperealestate.mp4",
+ "scrim": "#010923",
+ "scrim_top": 620,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#E3B33F"
+ },
+ "logo": {
+  "src": "tools/logos/realestate.png",
+  "x": 64,
+  "y": 84,
+  "w": 190,
+  "end_w": 380,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/e775bb75-6a4f-45ba-b7cd-59ddd62e6f85.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "en-US",
+  "gender": "FEMALE",
+  "voice": "en-US-Chirp3-HD-Achernar",
+  "rate": 1.0,
+  "gap": 0.25,
+  "lines": [
+   "Own a shop or an office in Istanbul, and planning to lease it out? Do these three checks first.",
+   "One: permitted use. Make sure the property's registered use and permits suit the tenant's business. A café, a clinic and an office all have different requirements.",
+   "Two: tenant screening. Verify the company and the people behind it. Understand how they will use the space, and ask for references.",
+   "Three: a clear written lease. Term and renewal, deposit and payment terms, maintenance, and who pays for what. No verbal promises.",
+   "Living abroad, or short on time? Tepe Real Estate handles it end to end, from screening to signing. Call us, or tap the WhatsApp button on our profile. Our numbers are on screen."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1780668495634-28c1151bbec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "ISTANBUL COMMERCIAL PROPERTY",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.1,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Leasing out your shop or office?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade",
+     "gap": 20
+    },
+    {
+     "text": "Do these 3 checks first.",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#E3B33F",
+     "at": 1.2,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1745806115041-8711ae239878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · PERMITTED USE",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Is the use allowed?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Registered use and permits must suit the tenant's business.",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "body",
+     "color": "#F2EEE4",
+     "at": 1.6,
+     "gap": 16
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1771147372627-7fffe86cf00b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · TENANT SCREENING",
+     "x": 96,
+     "y": 760,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Know who you sign with",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Company & identity checks",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "How the space will be used",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "References",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1698789225103-6284e8ddfbe8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7.5,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · WRITTEN LEASE",
+     "x": 96,
+     "y": 760,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 170,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.25,
+     "anim": "fade"
+    },
+    {
+     "text": "Put it all in writing",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 20
+    },
+    {
+     "text": "Term & renewal",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Deposit & payment terms",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    },
+    {
+     "text": "Maintenance: who pays what",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 20
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1780668495634-28c1151bbec2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "We handle it end to end",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Call  +90 533 192 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 48,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.9,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ],
+     "gap": 20
+    },
+    {
+     "text": "+90 850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.3
+    },
+    {
+     "text": "Tap the WhatsApp button on our profile",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#E3B33F",
+     "at": 1.7000000000000002
+    },
+    {
+     "text": "Comment “LEASE” and we'll reach out",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.1
+    }
+   ]
+  }
+ ]
+}
