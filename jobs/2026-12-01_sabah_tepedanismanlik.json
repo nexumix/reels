@@ -1,0 +1,544 @@
+{
+ "out": "out/2026-12-01/sabah_tepedanismanlik.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/danismanlik.png",
+  "x": 64,
+  "y": 84,
+  "w": 300,
+  "end_w": 560,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/bc6720a7-d15c-4800-9743-100aca812a13.m4a",
+  "volume": 0.15,
+  "loop": [
+   4.364,
+   15.273
+  ]
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Charon",
+  "rate": 0.92,
+  "gap": 0.35,
+  "lines": [
+   "Yurt dışına satış yapıyor musunuz? O zaman devlet desteklerini ve ihracat finansmanını birlikte kullanmayı bilmelisiniz.",
+   "Bir: önce yol haritası. Hedef pazarınızı ve ürününüzü netleştirin, size uygun destek programını ve başvuru takvimini belirleyin.",
+   "İki: Türk Eximbank. Sevk öncesi ihracat kredileri, sevk sonrası finansman ve ihracat kredi sigortası gibi araçlarla üretimi ve satışı finanse edebilirsiniz.",
+   "Üç: Ticaret Bakanlığı ihracat destekleri. Yurt dışı fuar katılımı, pazar araştırması, marka ve tanıtım faaliyetleri desteklenebilir.",
+   "Tepe Danışmanlık olarak uygunluk analizinden dosya hazırlığına, başvurudan takibe kadar destek ve finansmanı birlikte planlıyoruz.",
+   "Yol haritanızı birlikte çıkaralım. Hemen arayın ya da profildeki WhatsApp butonuna dokunun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1782398138737-e9be9a35545e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "İHRACATÇIYA FİNANSMAN",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.1,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Yurt dışına satıyor musun?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up",
+     "gap": 26
+    },
+    {
+     "text": "Destek ve finansmanı birlikte kullan",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 42,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.2,
+     "gap": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1498354178607-a79df2916198?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · DOĞRU PROGRAM",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Önce yol haritası",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Hedef pazar ve ürün",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Uygun destek programı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Başvuru takvimi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1759310610552-914069ec2e0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · EXİMBANK",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Üretimi ve satışı finanse et",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Sevk öncesi ihracat kredisi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Sevk sonrası finansman",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "İhracat kredi sigortası",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1763191804520-0ee79ba96543?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · İHRACAT DESTEKLERİ",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Yeni pazarlara açıl",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Yurt dışı fuar katılımı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Pazar araştırması",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Marka ve tanıtım",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1770837653011-b30f7f0e5e0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEPE DANIŞMANLIK",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Destek ve finansmanı birlikte planlayalım",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 14
+    },
+    {
+     "text": "Uygunluk analizi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Dosya ve başvuru",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.1,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Takip ve raporlama",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1782398138737-e9be9a35545e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Yol haritanı birlikte çıkaralım",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 1.0,
+     "pill": "#F28C0F",
+     "pad": [
+      28,
+      14
+     ],
+     "gap": 26
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.5,
+     "gap": 16
+    },
+    {
+     "text": "Ara  +90 216 434 83 73  ·  +90 850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 32,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.85,
+     "gap": 16
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.2,
+     "gap": 16
+    },
+    {
+     "text": "info@tepedanismanlik.com.tr",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 30,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 2.55,
+     "gap": 16
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,529 @@
+{
+ "out": "out/2026-12-01/sabah_teperealestate.mp4",
+ "scrim": "#010923",
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "progress": {
+  "color": "#E3B33F"
+ },
+ "logo": {
+  "src": "tools/logos/realestate.png",
+  "x": 64,
+  "y": 84,
+  "w": 190,
+  "end_w": 380,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/e775bb75-6a4f-45ba-b7cd-59ddd62e6f85.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "FEMALE",
+  "voice": "tr-TR-Chirp3-HD-Achernar",
+  "rate": 0.92,
+  "gap": 0.35,
+  "lines": [
+   "Yurt dışında mı yaşıyorsunuz? Peki İstanbul'daki eviniz şu an ne durumda? Yeni yıla otuz gün kala, Aralık kontrol listesi.",
+   "Bir: kira sözleşmesi. Bitiş ve yenileme tarihini bilin. Kira artışını kiracınıza yazılı iletin, teslim tutanağını güncel tutun.",
+   "İki: Dask ve konut sigortası. Poliçenin süresi dolmasın. Konut sigortası teminatını, aidat ve ortak giderleri de kontrol edin.",
+   "Üç: kış bakımı. Kombi ve petekler kontrol edilmeli. Rutubet ve tesisat sorunları büyümeden, kiracınızla bir bakım planı yapın.",
+   "Tepe Real Estate olarak siz uzaktayken evinizi yönetiyoruz. Kiracı bulma ve eleme, kira takibi ve düzenli durum raporu.",
+   "Eviniz uzakta, takibi bizde. Hemen arayın ya da profildeki WhatsApp butonuna dokunun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1760445073832-0ef10c094a14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "YURT DIŞINDAKİ EV SAHİBİNE",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.1,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Uzaktasın, evin ne durumda?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up",
+     "gap": 26
+    },
+    {
+     "text": "Yeni yıla 30 gün: Aralık kontrol listesi",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 42,
+     "font": "semi",
+     "color": "#E3B33F",
+     "at": 1.2,
+     "gap": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1755288268839-4c24e1afb620?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · KİRA SÖZLEŞMESİ",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 190,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Yenileme tarihini bil",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Bitiş ve yenileme tarihi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Kira artışı yazılı iletilsin",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Teslim tutanağı güncel",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1650206482154-eecf2b9ac03e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · DASK VE SİGORTA",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 190,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Poliçen dolmasın",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "DASK poliçesi yenileme",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Konut sigortası teminatı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Aidat ve ortak giderler",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1673038111329-d0fdc5eb5014?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · KIŞ BAKIMI",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 900,
+     "size": 190,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Kombi bakımını atlama",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Kombi ve petek kontrolü",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Rutubet ve tesisat",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Kiracıyla bakım planı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1765126941391-75d4ea7fc927?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TEPE REAL ESTATE",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Siz uzaktayken evinizi yönetiyoruz",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up",
+     "gap": 14
+    },
+    {
+     "text": "Kiracı bulma ve eleme",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Kira takibi ve tahsilat",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.1,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Düzenli durum raporu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1760445073832-0ef10c094a14?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Evin uzakta, takibi bizde",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#010923",
+     "at": 1.0,
+     "pill": "#E3B33F",
+     "pad": [
+      28,
+      14
+     ],
+     "gap": 26
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.5,
+     "gap": 16
+    },
+    {
+     "text": "Ara  +90 533 192 83 73",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.85,
+     "gap": 16
+    },
+    {
+     "text": "+90 850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.2,
+     "gap": 16
+    }
+   ]
+  }
+ ]
+}
