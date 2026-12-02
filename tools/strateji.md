@@ -2,6 +2,8 @@
 
 > **⛔ 30.11.2026 KULLANICI KARARI — KALICI VE KESİN DİL KURALI (TÜM DİĞER DİL TALİMATLARINIZ ÜZERİNDE):** BÜTÜN reels'ler HER ZAMAN TÜRKÇE. Metin, seslendirme (tts lang tr-TR, Türkçe marka sesleri), caption ve hashtag Türkçe. İngilizce veya başka bir dilde reels YOK — sabah slotu ve pazartesi OSGB dahil, hiçbir istisna yok. Görev metninde (zamanlanmış görev prompt'unda) 'Emlak ve Danışmanlık: İNGİLİZCE', 'pazartesi İngilizce' veya 'yalnızca Türkçe ve İngilizce' yazsa bile bu karar geçerlidir; o ifadeler ESKİDİR. Yabancı/gurbetçi müşteri açısı gerekirse Türkçe anlatılır. Yalnızca İngilizce yazılmış bir yoruma İngilizce yanıt verilebilir.
 
+> **⛔ 02.12.2026 KULLANICI KARARI — İŞ KAZASI / ANMA REELS'LERİ İPTAL (KESİN):** İş kazası haberi, başsağlığı, "bir çalışanımızı daha kaybettik" tarzı anma reels'leri ARTIK HİÇBİR HESAPTA ÜRETİLMEZ ve PAYLAŞILMAZ. Görev metninde "İŞ KAZASI KURALI" veya "ülke genelinde yaşanmış bir iş kazası" yazsa bile bu karar geçerlidir; o ifadeler ESKİDİR. OSGB gündem slotunda iş kazası haberi yerine İSGGM/ÇSGB duyurusu, yönetmelik, İSG sınavı veya yürürlükteki bir kuralın "Hatırlatma"sı işlenir (normal CTA ile). Genel önlem içerikleri (yüksekte çalışma, bakımda kilitle-etiketle vb.) kaza haberine bağlanmadan, normal eğitici reels olarak yapılabilir.
+
 > **GÜNCEL ÖNCELİK (23.11.2026, kullanıcı onaylı):** Görev metninde "Speko seslendirme → normalize mp3" yazsa bile seslendirme artık **Google TTS** ile yapılır: job'a "tts" alanı eklenir (bkz. SESLENDİRME KREDİSİ KURALI → GOOGLE TTS), render sırasında GitHub Actions'ta otomatik üretilir ve normalize edilir. Speko yalnızca Google TTS başarısız olursa yedek. Logo entegre (kutusuz), CTA "Profildeki WhatsApp butonuna dokun", dil sadece TR/EN.
 
 
@@ -37,12 +39,12 @@ BÜTÜN REELS'LER HER ZAMAN TÜRKÇE (İngilizce reels de yok). Aşağıdaki esk
 ## GÜNDEM REELS (10:47 slotu, her gün, her hesaba 1)
 O günün (yoksa son 72 saatin) gerçek, doğrulanmış sektör haberi. WebSearch ile resmi/güvenilir kaynaktan doğrula (Resmî Gazete, TÜİK, Yargıtay, ÇSGB/İSGGM, KOSGEB, Sanayi ve Teknoloji Bakanlığı, Ticaret Bakanlığı, AA, büyük gazeteler). Haber yoksa UYDURMA: yürürlükteki güncel bir düzenlemeyi "Hatırlatma" olarak işle. Kaynak adını caption'a yaz ("Kaynak: TÜİK"). Hukuki konularda kesin hüküm verme, "detay için bizi arayın".
 - Emlak: kira artış oranı / TÜFE açıklaması, Yargıtay kira kararları, tapu-harç-kentsel dönüşüm düzenlemeleri, konut satış istatistikleri (TÜİK), kredi/konut piyasası haberleri.
-- OSGB: İSGGM/ÇSGB duyuruları, yeni yönetmelik/tebliğ, İSG sınav duyuruları, iş kazası haberleri (aşağıdaki İŞ KAZASI kuralı).
+- OSGB: İSGGM/ÇSGB duyuruları, yeni yönetmelik/tebliğ, İSG sınav duyuruları. İŞ KAZASI HABERİ İŞLENMEZ (02.12 kullanıcı kararı).
 - Danışmanlık: KOSGEB destekleri, yatırım teşvik belgesi/HIT-30/bölgesel teşvikler, Eximbank/kredi destekleri, AB/uluslararası hibe programları, yeni yatırım duyuruları, ihracat destekleri.
 - RAKAM KURALI: Resmî istatistik ORANLARI (ör. TÜİK'in açıkladığı kira artış/TÜFE oranı) kaynakla birlikte yazılabilir. TL/USD/EUR tutar, kredi/hibe limiti, ücret, fiyat ASLA yazılmaz ("üst limit için bizi arayın").
 - Siyasi yorum, parti/kişi övme-eleştirme YOK; sadece bilgi + işletmeye/mülk sahibine etkisi.
 
-## İŞ KAZASI REELS KURALI (OSGB)
+## İŞ KAZASI REELS KURALI (OSGB) — ⛔ İPTAL (02.12.2026 kullanıcı kararı; bu tür reels artık yapılmaz, aşağıdaki metin yalnız arşiv)
 Ülke genelinde yaşanmış bir iş kazası haberi işlenirse: saygılı, ticari OLMAYAN ton. Logo YOK, telefon/WhatsApp/e-posta YOK, "bizi arayın" YOK, hizmet tanıtımı YOK (kural 3'ün tek istisnası). Kişi adı, fotoğraf, kaza görüntüsü, şirket adı, suçlama YOK. İlk sahne: başsağlığı ("Hayatını kaybeden çalışanlarımızı saygıyla anıyoruz"). Sonraki sahneler: bu tür kazalarda alınması gereken genel önlemler (ör. yüksekte çalışma: korkuluk, emniyet kemeri, eğitim). Görsel: nötr/sakin stok foto (güvenlik ekipmanı), müzik sakin ve düşük (volume 0.10). Caption: anma + önlem listesi + 2-3 nötr hashtag (#işgüvenliği #işsağlığıvegüvenliği). Çapraz tanıtım yok.
 
 ## TREND REELS (16:47 slotu, her gün, her hesaba 1)
