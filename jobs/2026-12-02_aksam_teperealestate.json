@@ -23,7 +23,7 @@
  },
  "scenes": [
   {
-   "photo": "https://images.unsplash.com/photo-1767680675696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1767680675696-e065b32dac89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 7,
    "fit": "cover",
    "elements": [
@@ -66,7 +66,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1724404853530?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1724404853530-a19ff2ed3c4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -159,7 +159,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1751346914991?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1751346914991-0e42cd7547f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -252,7 +252,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1761679296778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1761679296778-7f245d39148d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -345,7 +345,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1740512885236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1740512885236-4f648864efdc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -426,7 +426,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1767680675696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1767680675696-e065b32dac89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 10,
    "fit": "cover",
    "elements": [
