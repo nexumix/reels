@@ -1,0 +1,338 @@
+{
+ "out": "out/2026-12-02/gundem_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "transition": 1.0,
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/3d0c0697-78d5-49ee-918c-facf42792ec8.m4a",
+  "volume": 0.1
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 1.0,
+  "lines": [
+   "Bir çalışanımızı daha kaybettik. Bakım çalışması sırasında makineye sıkışarak hayatını kaybeden çalışanımızı saygıyla anıyor, yakınlarına başsağlığı diliyoruz.",
+   "Makine bakımı ve onarımı, iş kazalarının sık yaşandığı anlardan biri. Makine beklenmedik şekilde çalışabilir; hareketli parçalar sıkışma riski taşır.",
+   "Bakımdan önce makinenin tüm enerji kaynakları ayrılmalı, kilitlenmeli ve etiketlenmeli. Ardından makinenin gerçekten durduğu test edilmeli.",
+   "Bakım, yazılı talimatla, eğitimli ve yetkili kişilerce, gözetim altında yapılmalı. Koruyucular yerine takılmadan makine yeniden çalıştırılmamalı.",
+   "Her çalışan evine sağ salim dönmeli. İş güvenliği hepimizin ortak sorumluluğu."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1646901603899-45545eb7bcef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "GÜNDEM · ANMA",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Bir çalışanımızı daha kaybettik",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade"
+    },
+    {
+     "text": "Bakım çalışması sırasında makineye sıkışarak hayatını kaybeden çalışanımızı saygıyla anıyor, yakınlarına başsağlığı diliyoruz.",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1764114440403-4dd539cb582a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "BAKIMDA RİSK",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Bakım, en riskli anlardan biri",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Makine beklenmedik çalışabilir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Hareketli parçalar, sıkışma",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Rutin iş, dikkat azalır",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1774342966396-25243104bf65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "ÖNLEM 1",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Enerjiyi kes, kilitle, etiketle",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Tüm enerji kaynaklarını ayır",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kişisel kilit ve uyarı etiketi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Durduğunu test et",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1759148414485-5f624fe9d1ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "ÖNLEM 2",
+     "x": 96,
+     "y": 820,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.3,
+     "pill": "#FFFFFF",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Talimat, eğitim, gözetim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Yazılı bakım talimatı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Eğitimli ve yetkili personel",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Koruyucu takılmadan çalıştırma yok",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.6,
+     "pill": "#FFFFFF33",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1646901603899-45545eb7bcef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Her çalışan evine sağ salim dönmeli.",
+     "x": 72,
+     "y": 1000,
+     "w": 936,
+     "size": 92,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "İş güvenliği hepimizin ortak sorumluluğu.",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "body",
+     "color": "#EAF1FB",
+     "at": 1.0
+    }
+   ]
+  }
+ ]
+}
