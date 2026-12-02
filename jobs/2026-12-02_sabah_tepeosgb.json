@@ -1,0 +1,751 @@
+{
+ "out": "out/2026-12-02/sabah_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/a87dcb77-29b7-492f-b705-e9eb4cf0b757.m4a",
+  "volume": 0.11,
+  "loop": [
+   2.4,
+   14.4
+  ]
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 0.9,
+  "gap": 0.38,
+  "lines": [
+   "Binanızın kapalı otoparkında elektrikli araç şarj ediliyor mu? Yeni yangın yönetmeliğinin şarj kurallarını madde madde anlatıyoruz.",
+   "Önce takvim. Yönetmelik yirmi yedi Kasım'da Resmî Gazete'de yayımlandı. Bir Ocak iki bin yirmi sekizde yürürlüğe giriyor. Şarj sistemi olan mevcut binalara uyum için bir yıl daha süre var.",
+   "Bir: ev tipi prizden şarj bitiyor. Müstakil konutlar dışındaki binalarda, elektrikli araç, ev tipi prize takılan şarj kablosuyla şarj edilemeyecek. Uygun bir şarj ünitesi gerekiyor.",
+   "İki: acil durum butonu. Otoparktaki şarj sisteminin elektriğini hızla kesebilen bir acil durum butonu zorunlu. Yerini herkes bilmeli.",
+   "Üç: yangın yayılmasın. Şarj alanından diğer bölümlere yangının yayılmasını önleyecek tedbirler alınacak. Gerekli yerlerde uygun tipte yangın algılama ve erken uyarı sistemi kurulacak.",
+   "Dört: yer ve sınır. Araçların asansörle taşındığı kapalı otoparklarda şarj sistemi kurulamayacak. Her katta kurulabilecek şarj noktası sınırlı. Fazlası için yerel itfaiyenin uygun görüşü gerekiyor.",
+   "Beş: sorumluluk. Bina sahipleri ve yöneticiler, yangın güvenlik sistemlerini çalışır tutmak ve düzenli kontrol ettirmekle yükümlü. İşe, otoparktaki şarj noktalarını listeleyerek başlayın.",
+   "Bu seriyi kaçırmamak için Tepe OSGB'yi takip edin, videoyu kaydedin ve site yönetiminizle paylaşın. Otoparkınızı birlikte kontrol edelim: profildeki WhatsApp butonuna dokunun. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1694889651019-2d774dc5a9ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "YANGIN YÖNETMELİĞİ · BÖLÜM 4",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.1,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Otoparkta elektrikli araç şarj ediyor musun?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up",
+     "gap": 26
+    },
+    {
+     "text": "Yeni şarj kuralları, madde madde",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 42,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.2,
+     "gap": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1649288687380-a945562fabfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TAKVİM",
+     "x": 96,
+     "y": 760,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Acele yok, plan şart",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up",
+     "gap": 16
+    },
+    {
+     "text": "Yürürlük: 1 Ocak 2028",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Mevcut binalara süre: 1 Ocak 2029",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Resmî Gazete · 27 Kasım 2026",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1586943029669-98ae685c5c4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "01 · PRİZ",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Ev tipi prizle şarj yok",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Müstakil konutlar hariç",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Prize takılan şarj kablosu da",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Uygun şarj ünitesi gerekir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1778830354897-bb8bbb0bb185?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "02 · ACİL DURUM BUTONU",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Tek tuşla elektriği kes",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Acil durum butonu zorunlu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Şarj sisteminin enerjisini keser",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Yerini herkes bilmeli",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1785682118010-18bb78e482dc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "03 · YAYILMA VE ALGILAMA",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Yangın yayılmasın",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Yayılmayı önleyici tedbir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Gereken yerde algılama sistemi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Erken uyarı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1642802434537-ace4629fcade?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "04 · YER VE SINIR",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "04",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Her yere şarj kurulamaz",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Asansörlü otoparkta şarj yok",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Kat başına sınırlı şarj noktası",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Fazlası için itfaiye uygun görüşü",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1694889648009-7d463d711dfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "05 · SORUMLULUK",
+     "x": 96,
+     "y": 700,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "05",
+     "x": 72,
+     "y": "auto",
+     "w": 600,
+     "size": 190,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.25,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Sistem çalışır kalmalı",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.6,
+     "anim": "up",
+     "gap": 8
+    },
+    {
+     "text": "Bina sahibi ve yönetici yükümlü",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "Düzenli kontrol",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 3.4000000000000004,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    },
+    {
+     "text": "İlk adım: şarj noktalarını listele",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 5.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18,
+     "gap": 22
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1694889651019-2d774dc5a9ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Otoparkını birlikte kontrol edelim",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 78,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET  ·  PAYLAŞ",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 1.0,
+     "pill": "#F28C0F",
+     "pad": [
+      28,
+      14
+     ],
+     "gap": 26
+    },
+    {
+     "text": "Sıradaki bölüm: engelli ve yaşlıların tahliyesi",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.5,
+     "gap": 18
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.2,
+     "gap": 18
+    },
+    {
+     "text": "Ara  +90 216 434 83 73",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.6,
+     "gap": 18
+    },
+    {
+     "text": "WhatsApp  +90 532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.9,
+     "gap": 18
+    },
+    {
+     "text": "info@tepeosgb.com  ·  tepeosgb.com",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 30,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 3.0,
+     "gap": 18
+    }
+   ]
+  }
+ ]
+}
