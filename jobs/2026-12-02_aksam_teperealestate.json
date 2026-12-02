@@ -1,0 +1,511 @@
+{
+ "out": "out/2026-12-02/aksam_teperealestate.mp4",
+ "scrim": "#010923",
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "progress": {
+  "color": "#E3B33F"
+ },
+ "logo": {
+  "src": "tools/logos/realestate.png",
+  "x": 64,
+  "y": 84,
+  "w": 190,
+  "end_w": 380,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/e775bb75-6a4f-45ba-b7cd-59ddd62e6f85.m4a",
+  "volume": 0.15
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1767680675696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 7,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "EVİMİ SATMAK İSTİYORUM · BÖLÜM 5",
+     "x": 96,
+     "y": 860,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Tapu günü geldi. Bunları unutma.",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "3 adımlık kontrol listesi",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 50,
+     "font": "body",
+     "color": "#E3B33F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1724404853530?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "EVRAK",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Evrakı önceden hazırla",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Kimlik ve randevu bilgisi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Güncel DASK poliçesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Vekaletle satışta vekaletname",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1751346914991?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "ÖDEME",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Ödemeyi güvenle yap",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Yüklü nakit taşıma",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Güvenli Ödeme isteğe bağlı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Ödeme planı yazılı olsun",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1761679296778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TESLİM",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Teslimi kayda geçir",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Sayaç ve aidat durumu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Anahtar ve demirbaş listesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Teslim tutanağını imzala",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1740512885236?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "SON KONTROL",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Emin değilsen sor",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Belge listesi değişebilir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Randevu öncesi teyit et",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Uzmanla ilerle",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1767680675696?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Tapuya kadar yanınızdayız",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 78,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET  ·  PAYLAŞ",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#010923",
+     "at": 1.0,
+     "pill": "#E3B33F",
+     "pad": [
+      28,
+      14
+     ],
+     "gap": 26
+    },
+    {
+     "text": "Sıradaki bölüm: satıştan sonra yapılacaklar",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#E3B33F",
+     "at": 1.5,
+     "gap": 16
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.85,
+     "gap": 16
+    },
+    {
+     "text": "Ara  0533 192 83 73  ·  0850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.2,
+     "gap": 16
+    }
+   ]
+  }
+ ],
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "FEMALE",
+  "voice": "tr-TR-Chirp3-HD-Achernar",
+  "rate": 0.92,
+  "gap": 0.35,
+  "lines": [
+   "Alıcıyla anlaştın, tapu randevusu alındı. Peki o gün neleri unutmamalısın? Evimi satmak istiyorum serisinin beşinci bölümü: tapu günü kontrol listesi.",
+   "Bir: evrakı önceden hazırla. Kimliğin ve randevu bilgin yanında olsun. Güncel DASK poliçesi tapu işlemi için gereklidir. Vekaletle satış yapılacaksa vekaletnameyi önceden kontrol et.",
+   "İki: ödemeyi güvenle yap. Yüklü miktarda nakit taşımaktan kaçın. Tapuda Güvenli Ödeme Sistemi şu an isteğe bağlı olarak kullanılabiliyor. Ödeme planı mutlaka yazılı olsun.",
+   "Üç: teslimi kayda geçir. Sayaçların ve aidatın durumunu kontrol edin, anahtarları ve demirbaşları listeleyin, teslim tutanağını birlikte imzalayın.",
+   "Son olarak, istenen belgeler işleme göre değişebilir. Randevudan önce tapu müdürlüğünden teyit et, emin olmadığın noktada uzmanla ilerle.",
+   "Tepe Real Estate satışını ilk gösterimden tapu gününe kadar yönetir. Hemen arayın ya da profildeki WhatsApp butonuna dokunun. Seriyi kaçırmamak için takip edin, videoyu kaydedin."
+  ]
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "out": "out/2026-12-03/ozel_engelliler_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "transition": 1.0,
+ "grade": true,
+ "zoom": 0.05,
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/b5aba838-dc69-49a0-aada-d2536a1b886e.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 0.95,
+  "lines": [
+   "Üç Aralık, Dünya Engelliler Günü.",
+   "Erişilebilir bir işyeri, herkes için güvenli bir işyeridir.",
+   "Engelleri birlikte kaldıralım."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1563375053?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 4.5,
+   "elements": [
+    {
+     "text": "3 ARALIK",
+     "x": 96,
+     "y": 1040,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Dünya Engelliler Günü",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 112,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade"
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1773776649145?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 5.5,
+   "elements": [
+    {
+     "text": "Erişilebilir işyeri, herkes için güvenli işyeri.",
+     "x": 72,
+     "y": 1000,
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1451438143976?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 5.0,
+   "elements": [
+    {
+     "text": "Engelleri birlikte kaldıralım.",
+     "x": 72,
+     "y": 820,
+     "w": 936,
+     "size": 92,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "3 Aralık Dünya Engelliler Günü",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 46,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.4
+    }
+   ]
+  }
+ ]
+}
