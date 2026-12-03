@@ -1,0 +1,341 @@
+{
+ "out": "out/2026-12-03/kiralandi_balat_teperealestate.mp4",
+ "scrim": "#010923",
+ "scrim_top": 900,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.05,
+ "progress": {
+  "color": "#E3B33F"
+ },
+ "logo": {
+  "src": "tools/logos/realestate.png",
+  "x": 64,
+  "y": 84,
+  "w": 190,
+  "end_w": 380,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/e775bb75-6a4f-45ba-b7cd-59ddd62e6f85.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "FEMALE",
+  "voice": "tr-TR-Chirp3-HD-Achernar",
+  "rate": 1.0,
+  "gap": 0.3,
+  "lines": [
+   "Balat'taki hazır kafeyi sadece on günde kiraladık ve yeni kiracısına teslim ettik.",
+   "Nasıl mı? Önce mülkü en iyi haliyle gösterdik: profesyonel fotoğraflar ve net, güçlü bir ilan.",
+   "Sonra ilanı doğru kitleye ulaştırdık. İlan portallarında ve sosyal medyada aktif tanıtım yaptık.",
+   "Son adımda adaylarla görüştük, uygun kiracıyı seçtik ve sözleşmeden teslime kadar tüm süreci yönettik.",
+   "Sıradaki mülk seninki olsun. Kiralık evin, dükkanın ya da ofisin varsa Tepe Real Estate'i hemen arayın ya da profildeki WhatsApp butonuna dokunun."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "foto/balat/on.jpg",
+   "dur": 6,
+   "photo_y": 0.16,
+   "elements": [
+    {
+     "text": "KİRALANDI · BALAT",
+     "x": 96,
+     "y": 1150,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "10 günde kiraladık!",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 100,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "Hazır kafe, yeni kiracısına teslim edildi",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 46,
+     "font": "body",
+     "color": "#E3B33F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "foto/balat/sokak.jpg",
+   "dur": 8,
+   "photo_y": 0.16,
+   "elements": [
+    {
+     "text": "NASIL MI? · 01",
+     "x": 96,
+     "y": 1150,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Doğru vitrin",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "Profesyonel fotoğraf",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.4,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Net ve güçlü ilan",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.4,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "foto/balat/kose.jpg",
+   "dur": 8,
+   "photo_y": 0.16,
+   "elements": [
+    {
+     "text": "02",
+     "x": 96,
+     "y": 1150,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Doğru kitle",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "İlan portallarında öne çıkan ilan",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.4,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Sosyal medyada aktif tanıtım",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.4,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "foto/balat/mutfak.jpg",
+   "dur": 8,
+   "photo_y": 0.16,
+   "elements": [
+    {
+     "text": "03",
+     "x": 96,
+     "y": 1150,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Doğru kiracı",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 84,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "Adaylarla görüşme ve eleme",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.4,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Sözleşmeden teslime tek elden",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.4,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "foto/balat/ic.jpg",
+   "dur": 9,
+   "photo_y": 0.16,
+   "elements": [
+    {
+     "text": "Sıradaki mülk seninki olsun",
+     "x": 72,
+     "y": 1080,
+     "w": 936,
+     "at": 0.4,
+     "size": 72,
+     "font": "head",
+     "color": "#FFFFFF",
+     "anim": "up"
+    },
+    {
+     "text": "Ara  0533 192 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "at": 0.9,
+     "size": 50,
+     "font": "bold",
+     "color": "#010923",
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "0850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 44,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 1.3
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "body",
+     "color": "#E3B33F",
+     "at": 1.7
+    },
+    {
+     "text": "Yorumlara “KİRALIK” yaz, sana dönelim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "body",
+     "color": "#FFFFFF",
+     "at": 2.1
+    }
+   ]
+  }
+ ]
+}
