@@ -1,0 +1,435 @@
+{
+ "out": "out/2026-12-03/trend_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 600,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/ce81eb17-6e42-4d4e-8786-5e48aaf992e6.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 0.95,
+  "gap": 0.3,
+  "lines": [
+   "Bugün Dünya Engelliler Günü. İşyerinde engelli bir çalışanın varsa ya da işe alacaksan, bilmen gereken üç şey var.",
+   "Bir: risk değerlendirmesi. Mevzuatta engelli çalışanlar özel politika gerektiren gruplar arasında sayılır. Riskleri onlar için ayrıca değerlendir, acil durum planında destek kişisi belirle.",
+   "İki: sağlık gözetimi. İşe girişte ve düzenli aralıklarla sağlık muayenesi yapılır. İşyeri hekimi, çalışanın yapacağı işe uygunluğunu değerlendirir ve gerekirse düzenleme önerir.",
+   "Üç: istihdam ve erişim. Elli ve üzeri çalışanı olan özel sektör işyerlerinde yüzde üç engelli çalışan istihdamı zorunludur. Giriş, kapılar ve kaçış yolları da herkes için erişilebilir olmalı.",
+   "Tepe O se ge be ile risk değerlendirmenizi ve acil durum planınızı herkes için birlikte hazırlayalım. Hemen arayın ya da profildeki WhatsApp butonuna dokunun. Videoyu kaydedin, paylaşın."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1619618691037-751d1e6c9ad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TREND · 3 ARALIK ENGELLİLER GÜNÜ",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Engelli çalışanın var mı?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "İşverenin bilmesi gereken 3 şey",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 50,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1581090123456-6405208b0264?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "RİSK DEĞERLENDİRMESİ",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Özel politika gerektiren grup",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Engelli çalışanlar bu grupta",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Riskleri ayrıca değerlendir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Acil durumda destek kişisi ata",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1758691462848-ba1e929da259?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "SAĞLIK GÖZETİMİ",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "İşyeri hekimi değerlendirir",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "İşe giriş ve periyodik muayene",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Göreve uygunluk değerlendirmesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Gerekirse iş ve ortam düzenlemesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1765228805523-72100b8fa493?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "İSTİHDAM VE ERİŞİM",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "%3 kuralı ve erişilebilirlik",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "50+ çalışanda %3 engelli istihdamı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Giriş ve kapılar erişilebilir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kaçış yolları herkes için",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1619618691037-751d1e6c9ad1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Herkes için güvenli işyeri",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "at": 0.5,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "anim": "up"
+    },
+    {
+     "text": "Ara  0216 434 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "at": 0.9,
+     "size": 50,
+     "font": "bold",
+     "color": "#08295A",
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "WhatsApp  0532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 1.3,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "0850 305 40 19 · info@tepeosgb.com",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 1.7000000000000002,
+     "size": 36,
+     "font": "semi",
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 2.1,
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F"
+    },
+    {
+     "text": "Yorumlara “ERİŞİM” yaz, sana dönelim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 2.5,
+     "size": 36,
+     "font": "semi",
+     "color": "#FFFFFF"
+    }
+   ]
+  }
+ ]
+}

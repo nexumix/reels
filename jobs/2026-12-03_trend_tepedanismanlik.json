@@ -1,0 +1,435 @@
+{
+ "out": "out/2026-12-03/trend_tepedanismanlik.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 600,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/danismanlik.png",
+  "x": 64,
+  "y": 84,
+  "w": 300,
+  "end_w": 560,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/bc6720a7-d15c-4800-9743-100aca812a13.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Charon",
+  "rate": 1.0,
+  "gap": 0.3,
+  "lines": [
+   "Kasım enflasyonu açıklandı. TÜİK'e göre yıllık enflasyon yüzde otuz virgül sıfır sekiz. Maliyetler artarken yatırımı yalnızca kendi cebinden yapma. İşte üç destek kapısı.",
+   "Bir: yatırım teşvik belgesi. Makine ve ekipman yatırımında KDV istisnası ve gümrük vergisi muafiyeti gibi avantajlar sağlar. Kural basit: önce belge, sonra harcama.",
+   "İki: hibe ve destek programları. Kalkınma ajansları ve KOSGEB yıl boyunca farklı çağrılar açar. Projeyi ve bütçeyi doğru hazırlamak, son tarihi kaçırmamak işin yarısıdır.",
+   "Üç: ihracat destekleri. Ticaret Bakanlığı pazar araştırmasından yurt dışı fuarlara kadar pek çok kalemi destekler. İhracat geliri, artan maliyetlere karşı güçlü bir denge sağlar.",
+   "Tepe Danışmanlık ile hangi desteğe uygun olduğunu birlikte çıkaralım. Hemen arayın ya da profildeki WhatsApp butonuna dokunun. Videoyu kaydedin, işletme sahibi arkadaşlarınızla paylaşın."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1563083165-32e6c6918e49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TREND · KASIM ENFLASYONU",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Maliyetin arttı mı?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "Yıllık TÜFE %30,08 (TÜİK) · 3 destek kapısı",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 50,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1652888510609-ed2d2ad64d6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "YATIRIM TEŞVİK BELGESİ",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Makineyi almadan önce",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "KDV istisnası",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Gümrük vergisi muafiyeti",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Önce belge, sonra harcama",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1739190714542-93b504c414bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HİBE VE DESTEKLER",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Kalkınma ajansı ve KOSGEB",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Program çağrılarını takip et",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Proje ve bütçeyi doğru hazırla",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Son başvuru tarihini kaçırma",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1696287146802-af8ccce45601?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "İHRACAT DESTEKLERİ",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Yurt dışına aç, dengeyi kur",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Pazar araştırması",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Yurt dışı fuar katılımı",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Ticaret Bakanlığı destekleri",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1645641439640-87b0b4c51ba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Destek yol haritanı çıkaralım",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "at": 0.5,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "anim": "up"
+    },
+    {
+     "text": "Ara  0216 434 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "at": 0.9,
+     "size": 50,
+     "font": "bold",
+     "color": "#08295A",
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "WhatsApp  0532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 1.3,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "0850 305 40 19 · info@tepedanismanlik.com.tr",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 1.7000000000000002,
+     "size": 36,
+     "font": "semi",
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 2.1,
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F"
+    },
+    {
+     "text": "Yorumlara “DESTEK” yaz, sana dönelim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 2.5,
+     "size": 36,
+     "font": "semi",
+     "color": "#FFFFFF"
+    }
+   ]
+  }
+ ]
+}
