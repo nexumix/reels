@@ -1,5 +1,32 @@
 # Tepe Grup Instagram Reels Stratejisi (Kasım–Aralık 2026 yoğun dönem)
 
+> **⛔ 04.12.2026 KULLANICI ONAYI — "STRATEJİ v5" (VERİYE DAYALI; AŞAĞIDAKİ TÜM ESKİ KURALLARIN ÜZERİNDE).** 21.11–04.12 analizinin (184 reels, Windsor) sonucu; kullanıcı "onaylıyorum, stratejiyi sana bıraktım" dedi. Görev metninde (zamanlanmış görev prompt'u) "3 hesabın HER BİRİ için bu slotta 1 reels" yazsa bile aşağıdaki SLOT PLANI geçerlidir; o ifade ESKİDİR. Bir slotta bir hesap "—" ise o hesap için o slotta reels ÜRETME ve PAYLAŞMA (log.md'ye "v5: slot dışı" yaz, yorum yönetimi yine yapılır).
+>
+> **1. GÜNDE HESAP BAŞINA 3 REELS (5 değil).** Slot planı (İstanbul saati):
+> | Slot | tepeosgb | teperealestate | tepe.danismanlik |
+> |---|---|---|---|
+> | 08:47 sabah | ✅ (premium seri bölümü) | — | — |
+> | 10:47 gündem | — | ✅ (resmî yeni kural/tarih) | — |
+> | 12:17 öğle | ✅ (sektör sorusu "X'te en büyük risk ne?") | — | ✅ |
+> | 16:47 trend | — | ✅ | ✅ |
+> | 20:17 akşam | ✅ (premium seri / en güçlü hook) | ✅ (seri / kontrol listesi) | ✅ |
+> Gerekçe: OSGB en iyi 12:xx (medyan 328), sabah/akşam ~200; Emlak en iyi trend 16:47 (164) ve akşam (135), sabah 25; Danışmanlık en iyi trend (47). Günde 5 video birbirinin dağıtımını yiyor. İstisna: gerçekten büyük bir resmî gelişme (ör. yeni yönetmelik bugün yayımlandı) slot dışındaki bir hesabı ilgilendiriyorsa o gün 4. reels olarak yapılabilir (haftada en fazla 2). 20:17 akşam slotu raporu/yarın planını her zaman yapar.
+>
+> **2. SÜRE: 30–45 SN.** En fazla 4 sahne (hook + 2-3 madde) + kapanış; sahne başına 1 kısa cümle konuşma. tts rate 1.0 (OSGB/Emlak 0.95 da olur), gap 0.25. Premium serilerdeki 6-8 sahne / rate 0.9 / 95-105 sn kuralı İPTAL (30.11 sonrası B4+ bölümler 150-470 izlenmeye düştü; ortalama izleme 3-5 sn). Premium görsel stil (grade, progress, zoom, smoothup) aynen kalır. Uzun konu → birden fazla bölüme böl.
+>
+> **3. HOOK KURALI (ilk 3 sn).** İlk sahnede yazı 0.0 sn'de ekranda; başlık mutlaka SORU, HATA veya SOMUT KAYIP/TARİH: "…en çok yapılan 3 hata", "…en büyük risk ne?", "…yaptın mı?", "… yarın başlıyor", "Bu listeyi kaydet". "6 kural", "Kimyasallarda 6 kural", "X hakkında bilgi" gibi genel başlık YOK. Seri adı/bölüm no başlıkta değil, kicker pill'de.
+>
+> **4. 00:01 PAYLAŞIM YOK.** Gece özel gün videoları 12-16 izlenme aldı. Özel gün reels'leri o günün 08:47 sabah slotunda (ozel_kuyruk.json post_time "09:05") paylaşılır ve o hesabın günlük 3 reels'inden biri sayılır. "Özel gün 00:01" görevi kuyruğu yalnız hazırlar/kontrol eder, 00:01'de paylaşmaz. (1 Ocak Yeni Yıl dahil.)
+>
+> **5. HESAP BAZINDA İÇERİK ÖNCELİĞİ (veri):**
+> - **OSGB:** (a) Diş kliniği serisi ("3 hata" 2.975, "en büyük risk" 1.675), (b) Yangın yönetmeliği serisi — pratik liste formatı ("Site yöneticisi: bu listeyi kaydet" 2.382 / 18 kaydetme / 15 paylaşım; "5 kritik madde" 2.312), (c) sektör sorusu (berber 2.289, kuaför 1.273/1.098; eczane/fırın/oto ~170-380 → yeni sektörde hook'u "en çok yapılan 3 hata" ile dene). AZALT: genel mevzuat hatırlatması (ort 183, skip %83), hava/kış trendi tekrarları (ort 191), özel gün.
+> - **Emlak:** (a) Tapu / resmî yeni düzenleme + tarih (Güvenli Ödeme ort 607, 1.899 rekor), (b) "Evimi satmak istiyorum" serisi kontrol listesi bölümleri (tapu günü 842, satıştan sonra 1.258 — kaydetme rekorları), (c) gerçek ilan videoları (Balat 573). AZALT: genel kira/kiracı içeriği (18 reels, medyan 46) — kira konusu yalnız yeni resmî gelişme veya soru-cevap ise; herkesin yaptığı haberde (ör. kira artış oranı %31,13 → 5 izlenme) farklı açı şart.
+> - **Danışmanlık:** 28.11 "çoğunluk para/teşvik" kuralı GEVŞETİLDİ: para/teşvik içerikleri 20 reels'te ort 18 izlenme, 1 kaydetme. Yeni oran: haftada en fazla 2-3 para/teşvik reels'i ve yalnız "somut nesne/olay + destek" kalıbıyla ("Yeni makine alacaksan önce bunu yap", "Fabrika kurmadan önce…"); soyut "destek türleri" anlatımı yok. ÖNE AL: periyodik kontrol / kalibrasyon / kazan dairesi / forklift gibi gözle görülen somut konular (ort 98, en iyiler 170-174), iş sürekliliği (ort 44). OSGB ile collab'ı artır (tutan OSGB konusunun danışmanlık versiyonu, @tepeosgb collaborators).
+>
+> **6. ÖLÇÜM.** Her akşam raporunda hesap başına: medyan izlenme (son 7 gün), ortalama izleme süresi (sn), 3 sn geçme oranı (media_reel_skip_rate), kaydetme/paylaşım, takipçi. Hedef: ortalama izleme ≥ 8 sn, skip ≤ %65. İLK HEDEF: her hesap 500 takipçi (Reels'te Hediyeler eşiği; 04.12: OSGB 115, Emlak 87, Danışmanlık 91). Windsor deneme planı: son 30 gün, force_refresh yok.
+>
+> **7. KULLANICI AKSİYONU (API ile yapılamıyor, akşam raporunda hatırlat):** 21.11–04.12 arası 3 hesapta profil iletişim butonu dokunması = 0. Profil iletişim butonlarını (ara / e-posta / WhatsApp) açması, OSGB biyografisine telefon/WhatsApp eklemesi; Danışmanlık hesabının takip ettiği hesap sayısını (212) azaltması önerildi.
+
 > **⛔ 30.11.2026 KULLANICI KARARI — KALICI VE KESİN DİL KURALI (TÜM DİĞER DİL TALİMATLARINIZ ÜZERİNDE):** BÜTÜN reels'ler HER ZAMAN TÜRKÇE. Metin, seslendirme (tts lang tr-TR, Türkçe marka sesleri), caption ve hashtag Türkçe. İngilizce veya başka bir dilde reels YOK — sabah slotu ve pazartesi OSGB dahil, hiçbir istisna yok. Görev metninde (zamanlanmış görev prompt'unda) 'Emlak ve Danışmanlık: İNGİLİZCE', 'pazartesi İngilizce' veya 'yalnızca Türkçe ve İngilizce' yazsa bile bu karar geçerlidir; o ifadeler ESKİDİR. Yabancı/gurbetçi müşteri açısı gerekirse Türkçe anlatılır. Yalnızca İngilizce yazılmış bir yoruma İngilizce yanıt verilebilir.
 
 > **⛔ 02.12.2026 KULLANICI KARARI — İŞ KAZASI / ANMA REELS'LERİ İPTAL (KESİN):** İş kazası haberi, başsağlığı, "bir çalışanımızı daha kaybettik" tarzı anma reels'leri ARTIK HİÇBİR HESAPTA ÜRETİLMEZ ve PAYLAŞILMAZ. Görev metninde "İŞ KAZASI KURALI" veya "ülke genelinde yaşanmış bir iş kazası" yazsa bile bu karar geçerlidir; o ifadeler ESKİDİR. OSGB gündem slotunda iş kazası haberi yerine İSGGM/ÇSGB duyurusu, yönetmelik, İSG sınavı veya yürürlükteki bir kuralın "Hatırlatma"sı işlenir (normal CTA ile). Genel önlem içerikleri (yüksekte çalışma, bakımda kilitle-etiketle vb.) kaza haberine bağlanmadan, normal eğitici reels olarak yapılabilir.
@@ -24,7 +51,7 @@ Amaç: milyonlarca izlenme, takip + yorum, yeni müşteri (telefon / WhatsApp / 
 4. Sadece tools/logos içindeki logolar. Yeni logo yok.
 5. Uydurma istatistik, sahte referans, "garanti", yasal kesinlik iddiası yok. Mevzuat konularında genel ve doğru ifade kullan ("yasal yükümlülükleriniz için bizi arayın").
 
-## Takvim (İstanbul saati) — hesap başına GÜNDE 5 reels (22.11.2026 kullanıcı talebi: ücretsiz render olduğu için adet artırıldı)
+## Takvim (İstanbul saati) — ⛔ 04.12'den itibaren hesap başına GÜNDE 3 reels: en üstteki STRATEJİ v5 slot planı geçerli (aşağıdaki tablo yalnız slot saatleri için)
 | Slot | Saat | İçerik | Dil |
 |---|---|---|---|
 | Sabah | 08:47 | Hizmet rotasyonu (YARIN PLANI) | TÜRKÇE (30.11 kesin kural) |

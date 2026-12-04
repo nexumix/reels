@@ -12,7 +12,7 @@ KURAL: Takvimdeki gün geldiğinde ilgili hesap(lar)ın kutlama/anma reels'i **g
 |---|---|---|---|
 | 24 Kasım | Öğretmenler Günü | 3 hesap | kutlama |
 | 3 Aralık | Dünya Engelliler Günü | OSGB, Danışmanlık | farkındalık (erişilebilir işyeri) |
-| 1 Ocak | Yeni Yıl | 3 hesap | kutlama (31 Aralık 23:59 değil, 1 Ocak 00:01) |
+| 1 Ocak | Yeni Yıl | 3 hesap | kutlama — 04.12 v5: 00:01 DEĞİL, 1 Ocak sabah slotunda (post_time "09:05") |
 | 1-7 Mart | Deprem Haftası (1 Mart) | Emlak, OSGB | farkındalık (DASK, acil durum planı) |
 | 8 Mart | Dünya Kadınlar Günü | 3 hesap | kutlama |
 | 9 Mart 2027 (teyit) | Ramazan Bayramı 1. gün | 3 hesap | tebrik, dini sembol yok |
@@ -33,3 +33,5 @@ KURAL: Takvimdeki gün geldiğinde ilgili hesap(lar)ın kutlama/anma reels'i **g
 | 29 Ekim | Cumhuriyet Bayramı | 3 hesap | kutlama — EN ÖNEMLİ, en premium video |
 | 10 Kasım | Atatürk'ü Anma Günü | 3 hesap | ANMA: 00:01 yerine 09:05'te (saygı duruşu saati), CTA/müzik yok |
 | Kasım 2. perşembe | Dünya Kalite Günü | Danışmanlık (ISO 9001) | farkındalık |
+
+> 04.12.2026 STRATEJİ v5: Özel gün reels'leri artık 00:01'de paylaşılmaz (12-16 izlenme aldı); o günün sabah slotunda, post_time "09:05" ile paylaşılır ve hesabın günlük 3 reels'inden biri sayılır.
