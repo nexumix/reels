@@ -1,0 +1,435 @@
+{
+ "out": "out/2026-12-04/gundem_tepedanismanlik.mp4",
+ "scrim": "#08295A",
+ "scrim_top": 600,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.06,
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/danismanlik.png",
+  "x": 64,
+  "y": 84,
+  "w": 300,
+  "end_w": 560,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/bc6720a7-d15c-4800-9743-100aca812a13.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Charon",
+  "rate": 1.0,
+  "gap": 0.3,
+  "lines": [
+   "İmalatçı KOBİ'ler dikkat: KOSGEB Yeşil Sanayi desteğinde ön başvuru için son beş gün.",
+   "KOSGEB'in Sanayide Temiz ve Döngüsel Ekonomi çağrısında ön başvurular dokuz Aralık saat yirmi üç elli dokuzda kapanıyor. Enerji, su ve hammadde verimliliği, atık geri dönüşümü ve endüstriyel simbiyoz projeleri destekleniyor.",
+   "İmalat sektöründeki küçük ve orta ölçekli işletmeler başvurabiliyor; mikro işletmeler başvuramıyor. En az iki yıllık olmak, bilanço esasına göre defter tutmak ve güncel sanayi sicil belgesine sahip olmak da şartlar arasında.",
+   "Formu doldurup taslakta bırakmak yetmiyor; ön başvurunun sistemde onaylanması gerekiyor. Birinci aşamayı geçen işletmeler ardından proje başvurusu yapacak. Destek geri ödemeli; şartları önceden mutlaka kontrol edin.",
+   "Hemen ara, başvurunu birlikte hazırlayalım. Profildeki WhatsApp butonuna dokunun veya bizi arayın. Numaralarımız ekranda."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1724041875334-0a6397111c7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "GÜNDEM · SON 5 GÜN",
+     "x": 96,
+     "y": 900,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "KOSGEB Yeşil Sanayi desteğinde son 5 gün",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 96,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "fade"
+    },
+    {
+     "text": "Ön başvuru son gün: 9 Aralık · 23.59",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 46,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1730584474196-b0e8a29303e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 11,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "NE OLDU?",
+     "x": 96,
+     "y": 600,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Temiz ve döngüsel üretim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Enerji, su ve hammadde verimliliği",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Atık geri dönüşümü, endüstriyel simbiyoz",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Ön başvuru 9 Aralık’ta kapanıyor",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1720036236697-018370867320?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 11,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "KİMLER BAŞVURABİLİR?",
+     "x": 96,
+     "y": 600,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "İmalatçı KOBİ’ler",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Küçük ve orta ölçekli (mikro hariç)",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "En az 2 yıllık, bilanço esasına göre defter",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Güncel işletme beyanı ve sanayi sicil belgesi",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1615630859219-0459703c34e6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 11,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "NE YAPMALI?",
+     "x": 96,
+     "y": 600,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Taslakta bırakma, onayla",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Ön başvuruyu sistemde onayla",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Sonra proje başvurusu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Geri ödemeli: şartları önceden kontrol et",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 4.0,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1724041875334-0a6397111c7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "dur": 8,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Başvurunu birlikte hazırlayalım",
+     "x": 72,
+     "y": 800,
+     "w": 936,
+     "size": 80,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Ara  0216 434 83 73",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 50,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.9,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "WhatsApp  0532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 1.3,
+     "size": 44,
+     "font": "semi",
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "0850 305 40 19 · info@tepedanismanlik.com.tr",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 1.7000000000000002,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF"
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 2.1,
+     "size": 40,
+     "font": "semi",
+     "color": "#F28C0F"
+    },
+    {
+     "text": "Yorumlara “YEŞİL” yaz, sana dönelim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "at": 2.5,
+     "size": 36,
+     "font": "semi",
+     "color": "#FFFFFF"
+    }
+   ]
+  }
+ ]
+}
