@@ -32,11 +32,11 @@
   "rate": 0.95,
   "gap": 0.3,
   "lines": [
-   "Diş kliniklerinde yangın ve acil durumda en sık yapılan üç hata. Biri sizde de olabilir.",
-   "Bir: söndürücünün önünü kapatmak. Yangın söndürücü görünür ve kolay ulaşılır yerde olmalı. Ekipteki herkes yerini ve nasıl kullanılacağını bilmeli.",
-   "İki: tüpleri başıboş bırakmak. Oksijen ve gaz tüpleri devrilmeye karşı sabitlenmeli, ısı kaynaklarından ve yanıcı malzemelerden uzak tutulmalı.",
-   "Üç: planı kâğıtta bırakmak. Acil durum planı hazır ve güncel olmalı. Koltukta hasta varken tahliyeyi ekip olarak tatbikatla deneyin.",
-   "Tepe O S G B ile kliniğinin acil durum planını ve tatbikatını birlikte hazırlayalım. Seriyi kaçırmamak için takip edin, kaydedin. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
+   "Diş kliniklerinde yangın ve acil durumda en sık üç hata. Biri sizde de olabilir.",
+   "Bir: söndürücünün önünü kapatmak. Söndürücü görünür ve ulaşılır olmalı, herkes yerini ve kullanımını bilmeli.",
+   "İki: tüpleri başıboş bırakmak. Oksijen ve gaz tüpleri sabitlenmeli, ısı ve yanıcılardan uzak durmalı.",
+   "Üç: planı kâğıtta bırakmak. Acil durum planı güncel olmalı, tahliye tatbikatı düzenli yapılmalı.",
+   "Tepe O S G B ile acil durum planını birlikte hazırlayalım. Takip edin, kaydedin. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
   ]
  },
  "scenes": [
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1643252819983-7cfa20188914?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/5478792.jpg",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -238,7 +238,7 @@
    ]
   },
   {
-   "photo": "https://storage.orshot.com/stock/pixabay/photo/5436690.jpg",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/921034.jpg",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -297,7 +297,7 @@
      "radius": 18
     },
     {
-     "text": "Tahliye tatbikatı düzenli yapılsın",
+     "text": "Hastayla tahliye tatbikatı yapılsın",
      "x": 96,
      "y": "auto",
      "w": 900,
