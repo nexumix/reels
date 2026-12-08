@@ -29,14 +29,14 @@
   "lang": "tr-TR",
   "gender": "MALE",
   "voice": "tr-TR-Chirp3-HD-Achird",
-  "rate": 0.95,
+  "rate": 1.0,
   "gap": 0.3,
   "lines": [
-   "Binada yangın güvenliğinden kim sorumlu? En sık yapılan üç yanlış.",
-   "Bir: Bu iş itfaiyenin sanmak. Yeni yönetmelikte sorumlu; yapı sahibi, yönetici ya da işletmecidir. Apartmanda bu görevi bina yöneticisi üstlenir.",
-   "İki: Kat malikleri karışmaz sanmak. Sistemler ya da periyodik kontrol yaptırılmazsa, kat malikleri kurulu da sorumlu sayılabilir. Giderleri kat malikleri karşılar.",
-   "Üç: İzinsiz tadilatı önemsememek. Yangın güvenliğini bozan izinsiz değişiklikte; yapı sahibi, kullanıcı ya da işletmeci sorumlu tutulur.",
-   "Binanızın yangın güvenliğini Tepe O S G B ile birlikte gözden geçirelim. Takip edin, kaydedin. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
+   "Binada yangından kim sorumlu? En sık yapılan üç yanlış.",
+   "Bir: Bu iş itfaiyenin sanmak. Sorumlu; yapı sahibi, yönetici ya da işletmecidir. Apartmanda bu görev bina yöneticisinde.",
+   "İki: Kat malikleri karışmaz sanmak. Kontrol yaptırılmazsa kurul da sorumlu sayılabilir; giderleri kat malikleri karşılar.",
+   "Üç: İzinsiz tadilatı önemsememek. Bu durumda yapı sahibi, kullanıcı ya da işletmeci sorumlu tutulur.",
+   "Binanızı Tepe O S G B ile birlikte gözden geçirelim. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
   ]
  },
  "scenes": [
