@@ -92,7 +92,7 @@
    "fit": "cover",
    "elements": [
     {
-     "text": "KAYIT 1",
+     "text": "KİMLER",
      "x": 96,
      "y": 700,
      "w": 900,
@@ -185,7 +185,7 @@
    "fit": "cover",
    "elements": [
     {
-     "text": "KAYIT 2",
+     "text": "PROJELER",
      "x": 96,
      "y": 700,
      "w": 900,
@@ -278,7 +278,7 @@
    "fit": "cover",
    "elements": [
     {
-     "text": "KAYIT 3",
+     "text": "DESTEK",
      "x": 96,
      "y": 700,
      "w": 900,
