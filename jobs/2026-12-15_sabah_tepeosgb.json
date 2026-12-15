@@ -33,10 +33,10 @@
   "gap": 0.3,
   "lines": [
    "Yangın güvenlik holünde en sık yapılan üç hata. Sende hangisi var?",
-   "Bir: Holü depo gibi kullanmak. Bisiklet, dolap, koli… Yönetmeliğe göre hol boş tutulur; sorumlusu yapı sahibi, yönetici veya işletmecidir.",
-   "İki: Sıradan kapı takmak. Hol, en az doksan dakika dayanıklı yangın kapısıyla ayrılır; duvar, tavan ve tabanda yanmaz malzeme kullanılır.",
-   "Üç: Holü dar yapmak. Net alan en az üç metrekare olmalı; kaçış yönündeki ölçü de bir virgül sekiz metreden az olamaz.",
-   "Yönetmelik bir Ocak iki bin yirmi sekizde yürürlüğe giriyor. Binanız için yangın güvenliği kontrolü isterseniz Tepe O S G B'yi arayın ya da profildeki WhatsApp butonuna dokunun."
+   "Bir: Holü depo gibi kullanmak. Koli, dolap, bisiklet olmaz. Hol boş tutulur; sorumlusu yapı sahibi, yönetici veya işletmecidir.",
+   "İki: Sıradan kapı takmak. Hol, en az doksan dakika dayanıklı yangın kapısı ve yanmaz malzemeyle yapılır.",
+   "Üç: Holü dar yapmak. Net alan en az üç metrekare, kaçış yönündeki ölçü en az bir virgül sekiz metre.",
+   "Yönetmelik bir Ocak iki bin yirmi sekizde yürürlüğe giriyor. Binanızın kontrolü için Tepe O S G B'yi arayın ya da profildeki WhatsApp butonuna dokunun."
   ]
  },
  "scenes": [
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1629422977774-d910812d2528?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1570086625846-f33f679eb4f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=85&w=1600",
    "dur": 7,
    "fit": "cover",
    "elements": [
@@ -127,7 +127,7 @@
      "anim": "up"
     },
     {
-     "text": "Bisiklet, dolap, koli yok",
+     "text": "Koli, dolap, bisiklet yok",
      "x": 96,
      "y": "auto",
      "w": 900,
