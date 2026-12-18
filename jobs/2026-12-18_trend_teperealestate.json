@@ -1,0 +1,392 @@
+{
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "out": "out/2026-12-18/trend_teperealestate.mp4",
+ "scrim": "#010923",
+ "progress": {
+  "color": "#E3B33F"
+ },
+ "logo": {
+  "src": "tools/logos/realestate.png",
+  "x": 64,
+  "y": 84,
+  "w": 190,
+  "end_w": 380,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/e775bb75-6a4f-45ba-b7cd-59ddd62e6f85.m4a",
+  "volume": 0.15
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "FEMALE",
+  "voice": "tr-TR-Chirp3-HD-Achernar",
+  "rate": 1.0,
+  "gap": 0.3,
+  "lines": [
+   "Tapuda satış bedelini düşük mü gösterdin? Gerçek değer sistemi gündemde. Bugün bile geçerli üç risk var.",
+   "Bir: eksik harç geri istenir. Üstelik cezasıyla birlikte. Yalnız alıcıdan değil, satıcıdan da.",
+   "İki: satış iptal olursa paran tehlikede. Gerçek ödemeyi ispatlayamazsan, yalnızca tapuda yazan bedeli isteyebilirsin.",
+   "Üç: evi sonra satarken vergi çıkabilir. Beş yıl içinde satarsan, kazancın kâğıt üzerinde olduğundan yüksek görünür.",
+   "Satışını baştan doğru planla. Tepe Real Estate'i hemen ara, ya da profildeki WhatsApp butonuna dokun."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1685537710889-84750d9fec12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TAPUDA GERÇEK DEĞER · GÜNDEM",
+     "x": 96,
+     "y": 880,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Tapuda bedeli düşük mü gösterdin?",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "Bilmen gereken 3 risk",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 48,
+     "font": "body",
+     "color": "#E3B33F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1781690643160-73d0743dfbde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "TAPU HARCI",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Eksik harç cezayla döner",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Fark + vergi cezası istenir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Alıcı da satıcı da sorumlu",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1676181739678-47d76dc38a87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "İPTAL RİSKİ",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Paranı geri alamayabilirsin",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Satış iptal olursa ispat gerekir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "İspat yoksa: tapuda yazan bedel",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1585669670790-bc8848a498fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "SONRAKİ SATIŞ",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#010923",
+     "at": 0.2,
+     "pill": "#E3B33F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#E3B33F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Satarken vergi çıkabilir",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "5 yıl içinde satışta dikkat",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Kazanç kâğıtta yüksek görünür",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#E3B33F38",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1685537710889-84750d9fec12?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Satışını baştan doğru planlayalım",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 72,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET  ·  PAYLAŞ",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#010923",
+     "at": 1.0,
+     "gap": 26,
+     "pill": "#E3B33F",
+     "pad": [
+      28,
+      14
+     ]
+    },
+    {
+     "text": "Yorumlara 'TAPU' yaz, sana dönelim",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#E3B33F",
+     "at": 1.35,
+     "gap": 16
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.7,
+     "gap": 16
+    },
+    {
+     "text": "Ara  0533 192 83 73",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 38,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.05,
+     "gap": 16
+    },
+    {
+     "text": "0850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.4,
+     "gap": 16
+    }
+   ]
+  }
+ ]
+}
