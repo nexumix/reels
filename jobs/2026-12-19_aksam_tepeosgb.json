@@ -1,0 +1,407 @@
+{
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "out": "out/2026-12-19/aksam_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/ce81eb17-6e42-4d4e-8786-5e48aaf992e6.m4a",
+  "volume": 0.15,
+  "loop": [
+   2.857,
+   14.286
+  ]
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 1.0,
+  "gap": 0.3,
+  "lines": [
+   "Diş kliniğinde bistüri ve frez kullanırken en sık yapılan üç hata. Biri derin kesiğe yol açabilir.",
+   "Bir: frezi takılı bırakmak. Başlığı üniteden sökmeden önce frezi çıkarın. Açıkta kalan uç elinizi yaralar.",
+   "İki: kirli aletleri elle toplamak. Göremediğiniz kabın içine elinizi sokmayın. Süzgeçli sepet ve maşa kullanın.",
+   "Üç: bistüriyi elden ele vermek. Tepsiye bırakın, diğer kişi oradan alsın. İşi biten ucu hemen delinmez kutuya atın.",
+   "Tepe O S G B ile kliniğinizin risklerini birlikte değerlendirelim. Takip edin, kaydedin. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1691935443892-c08791a3e944?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "DİŞ KLİNİĞİ SERİSİ · BÖLÜM 24",
+     "x": 96,
+     "y": 880,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Bistüri ve frezde en sık yapılan 3 hata",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "Biri derin kesiğe yol açabilir",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 48,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/3264741.jpg",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 1",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Frezi takılı bırakmak",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Başlığı sökmeden önce çıkar",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Açıkta kalan uç yaralar",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1690306815535-dbe66a7c6185?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 2",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Aletleri elle toplamak",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Göremediğin kaba elini sokma",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Süzgeçli sepet ve maşa kullan",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1691935444805-35a601d2a357?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 3",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Elden ele vermek",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Tepsiye bırak, oradan alınsın",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Biten ucu delinmez kutuya at",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1691935443892-c08791a3e944?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Kliniğinde bistüri elden ele mi veriliyor?",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 72,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET  ·  PAYLAŞ",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 1.0,
+     "gap": 26,
+     "pill": "#F28C0F",
+     "pad": [
+      28,
+      14
+     ]
+    },
+    {
+     "text": "Sıradaki bölüm: ışınlı dolgu cihazında göz güvenliği",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.35,
+     "gap": 16
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.7,
+     "gap": 16
+    },
+    {
+     "text": "Ara  0216 434 83 73  ·  0850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.05,
+     "gap": 16
+    },
+    {
+     "text": "WhatsApp  0532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.4,
+     "gap": 16
+    },
+    {
+     "text": "info@tepeosgb.com  ·  tepeosgb.com",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 30,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.75,
+     "gap": 16
+    }
+   ]
+  }
+ ]
+}
