@@ -37,7 +37,7 @@
  },
  "scenes": [
   {
-   "photo": "https://images.unsplash.com/photo-1767680675696-e065b32dac89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1784288195989-056788fdae4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 6,
    "fit": "cover",
    "elements": [
@@ -80,7 +80,7 @@
    ]
   },
   {
-   "photo": "https://storage.orshot.com/stock/pixabay/photo/7292235.jpg",
+   "photo": "https://images.unsplash.com/photo-1501556466850-7c9fa1fccb4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -311,7 +311,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1767680675696-e065b32dac89?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
+   "photo": "https://images.unsplash.com/photo-1784288195989-056788fdae4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=1600",
    "dur": 10,
    "fit": "cover",
    "elements": [
