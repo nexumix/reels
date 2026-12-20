@@ -41,7 +41,7 @@
  },
  "scenes": [
   {
-   "photo": "https://images.unsplash.com/photo-1532635026-d12867005472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/2696005.jpg",
    "dur": 6,
    "fit": "cover",
    "elements": [
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1621295749462-a105444ffbe4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/2329536.jpg",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -161,7 +161,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1532635042-a6f6ad4745f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "photo": "https://images.unsplash.com/photo-1796411021751-474f5ca79a6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -204,7 +204,7 @@
      "anim": "up"
     },
     {
-     "text": "Plaka kayarsa forklift devrilir",
+     "text": "Plaka kayarsa forklift devrilebilir",
      "x": 96,
      "y": "auto",
      "w": 900,
@@ -315,7 +315,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1532635026-d12867005472?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/2696005.jpg",
    "dur": 10,
    "fit": "cover",
    "elements": [
