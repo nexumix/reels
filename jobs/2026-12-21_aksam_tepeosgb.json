@@ -1,0 +1,407 @@
+{
+ "scrim_top": 560,
+ "transition": 1.0,
+ "xfade": "smoothup",
+ "grade": true,
+ "zoom": 0.07,
+ "out": "out/2026-12-21/aksam_tepeosgb.mp4",
+ "scrim": "#08295A",
+ "progress": {
+  "color": "#F28C0F"
+ },
+ "logo": {
+  "src": "tools/logos/osgb.png",
+  "x": 64,
+  "y": 84,
+  "w": 230,
+  "end_w": 440,
+  "end_y": 330
+ },
+ "music": {
+  "src": "https://cdn.orshot.com/library/music/ce81eb17-6e42-4d4e-8786-5e48aaf992e6.m4a",
+  "volume": 0.15,
+  "loop": [
+   2.857,
+   14.286
+  ]
+ },
+ "tts": {
+  "lang": "tr-TR",
+  "gender": "MALE",
+  "voice": "tr-TR-Chirp3-HD-Achird",
+  "rate": 1.0,
+  "gap": 0.3,
+  "lines": [
+   "Diş kliniğinde oksijen tüpü kullanırken en sık yapılan üç hata. Biri yangın çıkarabilir.",
+   "Bir: tüpe yağlı ya da kremli elle dokunmak. Yağ, oksijenle temas edince alev alabilir. Elinizi yıkayın, el jeli tamamen kurusun.",
+   "İki: vanayı birden açmak. Vanayı her zaman yavaşça açın, sonra kaçak var mı kontrol edin.",
+   "Üç: tüpü sabitlemeden bırakmak. Duvara ya da arabasına sabitleyin. Doluluğunu ve son kullanma tarihini de kontrol edin.",
+   "Tepe O S G B ile kliniğinizin risklerini birlikte değerlendirelim. Takip edin, kaydedin. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
+  ]
+ },
+ "scenes": [
+  {
+   "photo": "https://images.unsplash.com/photo-1620418583334-4edb19ffc86e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "dur": 6,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "DİŞ KLİNİĞİ SERİSİ · BÖLÜM 26",
+     "x": 96,
+     "y": 880,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "Oksijen tüpünde en sık 3 hata",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 88,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.0,
+     "anim": "up"
+    },
+    {
+     "text": "Biri yangın çıkarabilir",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 48,
+     "font": "body",
+     "color": "#F28C0F",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1583260386460-ac677559abd0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 1",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "01",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Yağlı, kremli elle dokunmak",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Yağ oksijenle alev alabilir",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Elini yıka, jel tamamen kurusun",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/5298757.jpg",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 2",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "02",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Vanayı birden açmak",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Vanayı her zaman yavaşça aç",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Sonra kaçak kontrolü yap",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1771077800818-56c3b616cca5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "dur": 9,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "HATA 3",
+     "x": 96,
+     "y": 640,
+     "w": 900,
+     "size": 32,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 0.2,
+     "pill": "#F28C0F",
+     "pad": [
+      24,
+      12
+     ]
+    },
+    {
+     "text": "03",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 150,
+     "font": "head",
+     "color": "#F28C0F",
+     "at": 0.3,
+     "anim": "fade",
+     "gap": 10
+    },
+    {
+     "text": "Tüpü sabitlememek",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 76,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.5,
+     "anim": "up"
+    },
+    {
+     "text": "Duvara ya da arabasına sabitle",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.6,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    },
+    {
+     "text": "Doluluk ve son tarihi kontrol et",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 42,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.8,
+     "pill": "#F28C0F40",
+     "pad": [
+      26,
+      14
+     ],
+     "radius": 18
+    }
+   ]
+  },
+  {
+   "photo": "https://images.unsplash.com/photo-1620418583334-4edb19ffc86e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=85&w=2400",
+   "dur": 10,
+   "fit": "cover",
+   "elements": [
+    {
+     "text": "Kliniğindeki oksijen tüpü sabit mi?",
+     "x": 72,
+     "y": 790,
+     "w": 936,
+     "size": 72,
+     "font": "head",
+     "color": "#FFFFFF",
+     "at": 0.4,
+     "anim": "up"
+    },
+    {
+     "text": "TAKİP ET  ·  KAYDET  ·  PAYLAŞ",
+     "x": 96,
+     "y": "auto",
+     "w": 900,
+     "size": 44,
+     "font": "bold",
+     "color": "#08295A",
+     "at": 1.0,
+     "gap": 26,
+     "pill": "#F28C0F",
+     "pad": [
+      28,
+      14
+     ]
+    },
+    {
+     "text": "Sıradaki bölüm: kompresörde en sık 3 hata",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 36,
+     "font": "semi",
+     "color": "#F28C0F",
+     "at": 1.35,
+     "gap": 16
+    },
+    {
+     "text": "Profildeki WhatsApp butonuna dokun",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 40,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 1.7,
+     "gap": 16
+    },
+    {
+     "text": "Ara  0216 434 83 73  ·  0850 305 40 19",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.05,
+     "gap": 16
+    },
+    {
+     "text": "WhatsApp  0532 138 51 54",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 34,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.4,
+     "gap": 16
+    },
+    {
+     "text": "info@tepeosgb.com  ·  tepeosgb.com",
+     "x": 72,
+     "y": "auto",
+     "w": 936,
+     "size": 30,
+     "font": "semi",
+     "color": "#FFFFFF",
+     "at": 2.75,
+     "gap": 16
+    }
+   ]
+  }
+ ]
+}
