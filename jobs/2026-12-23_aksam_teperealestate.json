@@ -85,7 +85,7 @@
    "fit": "cover",
    "elements": [
     {
-     "text": "ADIM 1",
+     "text": "HATA 1",
      "x": 96,
      "y": 640,
      "w": 900,
@@ -162,7 +162,7 @@
    "fit": "cover",
    "elements": [
     {
-     "text": "ADIM 2",
+     "text": "HATA 2",
      "x": 96,
      "y": 640,
      "w": 900,
@@ -239,7 +239,7 @@
    "fit": "cover",
    "elements": [
     {
-     "text": "ADIM 3",
+     "text": "HATA 3",
      "x": 96,
      "y": 640,
      "w": 900,
