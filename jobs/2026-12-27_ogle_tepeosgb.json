@@ -33,15 +33,15 @@
   "gap": 0.25,
   "lines": [
    "Kan alma biriminde en çok yapılan üç hata. Biri, saniyeler içinde iğne batmasına dönüşür.",
-   "Bir: kullanılmış iğnenin kapağını geri takmak. Kapak geri takılmaz, iğne eğilmez, kırılmaz; doğrudan kesici delici kutusuna atılır.",
+   "Bir: kullanılmış iğnenin kapağını geri takmak. Kapak takılmaz, iğne eğilmez; doğrudan kesici delici kutusuna atılır.",
    "İki: kesici delici kutusunu ağzına kadar doldurmak. Kutu dörtte üçü dolunca kapağı sıkıca kapatılır ve kırmızı atık poşetine konur.",
-   "Üç: eldivensiz kan almak. İşlemden önce el hijyeni sağlanır ve eldiven giyilir; işlem sonunda eldiven tıbbi atığa atılır, eller yeniden temizlenir.",
+   "Üç: eldivensiz kan almak. İşlemden önce el hijyeni sağlanır, eldiven giyilir; sonra eldiven tıbbi atığa atılır.",
    "Sağlık ekibinizi birlikte koruyalım. Tepe OSGB risk değerlendirmenizi yapar, çalışanlarınıza eğitim verir. Hemen arayın ya da profildeki WhatsApp butonuna dokunun."
   ]
  },
  "scenes": [
   {
-   "photo": "https://images.unsplash.com/photo-1719461341347-dac3e2087b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "photo": "https://images.unsplash.com/photo-1760074032551-fef8992ca72d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
    "dur": 5.5,
    "fit": "cover",
    "elements": [
@@ -363,7 +363,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1719461341347-dac3e2087b59?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
+   "photo": "https://images.unsplash.com/photo-1760074032551-fef8992ca72d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1600",
    "dur": 9,
    "fit": "cover",
    "elements": [
