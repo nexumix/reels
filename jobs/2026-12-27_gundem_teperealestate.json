@@ -28,11 +28,11 @@
   "rate": 1.0,
   "gap": 0.3,
   "lines": [
-   "Binanda büyük bir tadilat mı var? Yirmi beş Aralık'ta Resmî Gazete'de enerji kuralı değişti. Bilmen gereken üç şey.",
+   "Binanda büyük bir tadilat mı var? Resmî Gazete'de enerji kuralı değişti. Bilmen gereken üç şey.",
    "Bir: yaklaşık sıfır enerjili bina şartında, binanın ilk yapı ruhsatı aldığı tarihteki kurallar esas alınıyor.",
    "İki: diğer enerji performansı şartlarında ise esaslı tadilatın ya da yeni ruhsatın tarihindeki kurallar uygulanıyor.",
-   "Üç: esaslı tadilat; taşıyıcı sistemi, inşaat alanını, daire sayısını ya da kullanım amacını değiştiren iş. Böyle bir değişiklik yoksa ilk ruhsat kuralları geçerli.",
-   "Binana hangi kuralın uyduğunu birlikte netleştirelim. Tepe Real Estate'i ara, ya da profildeki WhatsApp butonuna dokun."
+   "Üç: esaslı tadilat; taşıyıcı sistemi, alanı, daire sayısını ya da kullanım amacını değiştiren iş. Değişiklik yoksa ilk ruhsat kuralları geçerli.",
+   "Binana hangi kuralın uyduğunu birlikte netleştirelim. Tepe Real Estate'i ara ya da WhatsApp'tan yaz."
   ],
   "say": {}
  },
@@ -81,7 +81,7 @@
    ]
   },
   {
-   "photo": "https://storage.orshot.com/stock/pixabay/photo/8499896.jpg",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/5567525.jpg",
    "dur": 9,
    "fit": "cover",
    "elements": [
@@ -235,7 +235,7 @@
    ]
   },
   {
-   "photo": "https://images.unsplash.com/photo-1698846296220-e44d9d4b9100?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NzMzMjZ8MHwxfGFsbHx8fHx8fHx8fDE3OTgzNTc5ODZ8&ixlib=rb-4.1.0&q=80&w=1600",
+   "photo": "https://storage.orshot.com/stock/pixabay/photo/2179337.jpg",
    "dur": 10,
    "fit": "cover",
    "elements": [
