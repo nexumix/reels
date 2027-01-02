@@ -28,11 +28,11 @@
   "rate": 1.0,
   "gap": 0.3,
   "lines": [
-   "Evini kiraya veriyorsan ya da satacaksan, 2027'de iki vergi sınırı değişti. Bilmen gereken üç şey.",
-   "Bir: konut kira geliri istisnası yeniden değerleme oranıyla güncellendi. Yeni sınır, 2027'de elde edilen kiralara uygulanıyor.",
-   "İki: 2026 kiraların Mart ayında eski sınırla beyan edilir. Birden fazla evin varsa istisna bir kez uygulanır, işyeri kirası kapsam dışı.",
-   "Üç: bedelle aldığın evi beş yıl dolmadan satarsan, kazanç değer artışı vergisine tabi olabilir. Satmadan önce hesapla.",
-   "Kendi durumun için mali müşavirine danış. Satış ve kiralama planın için Tepe Real Estate'i ara ya da WhatsApp'tan yaz."
+   "Evini kiraya veriyorsan ya da satacaksan, 2027'de iki vergi sınırı değişti.",
+   "Bir: konut kira geliri istisnası güncellendi. Yeni sınır 2027 kiralarına uygulanıyor.",
+   "İki: 2026 kiraları Mart'ta eski sınırla beyan edilir. Birden fazla evde istisna bir kez uygulanır.",
+   "Üç: bedelle aldığın evi beş yıl dolmadan satarsan kazanç vergiye tabi olabilir.",
+   "Mali müşavirine danış. Satış ve kira planın için Tepe Real Estate'i ara ya da WhatsApp'tan yaz."
   ],
   "say": {}
  },
